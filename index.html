@@ -551,6 +551,8 @@ h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;ma
   .rw .lbar{max-width:900px}
   .paper{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--rule);box-shadow:0 30px 60px -30px light-dark(rgba(40,0,20,.25),rgba(0,0,0,.8))}
   .paper img{display:block;width:100%;height:auto}
+  .paper iframe{display:block;width:100%;height:min(1240px,calc(100vh - 140px));border:0;background:#525659}
+  .lbar .acts{display:flex;gap:8px}.lbar .acts[hidden]{display:none}
   .rt{max-width:900px;margin:22px auto 0}
   .rt summary{cursor:pointer;font-weight:500;padding:10px 0}
   .ol .sx{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:12px 36px;padding:26px 0;border-top:1px solid var(--rule)}
@@ -565,8 +567,8 @@ h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;ma
   @media(max-width:700px){.ol .sx{grid-template-columns:minmax(0,1fr)}}
   </style>
   <div class="rw"><div class="wrap">
-    <div class="lbar"><h2>Résumé</h2></div>
-    <div class="paper"><img src="resume.webp" width="1406" height="1988" alt="Mohammed El Himar’s one-page résumé: education, work experience, projects, leadership, skills, certifications and languages." loading="lazy"></div>
+    <div class="lbar"><h2>Résumé</h2><div class="acts" id="pdfacts" hidden><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Open the PDF</a><a class="btn" href="resume.pdf" download="Mohammed-El-Himar-Resume.pdf">Download</a></div></div>
+    <div class="paper" id="paper"><img src="resume.webp" width="1406" height="1988" alt="Mohammed El Himar’s one-page résumé: education, work experience, projects, leadership, skills, certifications and languages." loading="lazy"></div>
     <details class="rt"><summary>Read the résumé as text</summary><div class="ol" id="outline"></div></details>
   </div></div>
   <div class="pn wrap"></div>
@@ -827,6 +829,13 @@ const route=()=>{let h=location.hash.slice(1);if(!order.includes(h))h='overview'
  document.title=h==='overview'?'Mohammed El Himar':`${pageName(h)}, Mohammed El Himar`;
  window.scrollTo(0,0);if(h==='overview')fontsReady.then(()=>{boot();drawRiver()})};
 addEventListener('hashchange',route);route();
+
+/* ---------- résumé PDF: shown when resume.pdf sits beside the page ---------- */
+fetch('resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok||!/pdf/.test(r.headers.get('content-type')||''))return;
+ document.getElementById('pdfacts').hidden=false;
+ if(matchMedia('(max-width: 700px)').matches)return;
+ const f=document.createElement('iframe');f.src='resume.pdf#view=FitH&toolbar=1';f.title='Mohammed El Himar, résumé (PDF)';
+ document.getElementById('paper').replaceChildren(f)}).catch(()=>{});
 }
 </script>
 </body>
