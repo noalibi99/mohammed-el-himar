@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed El Himar</title>
+<meta name="claude:search" content="A personal profile site for a data, AI and digital transformation candidate, organised as separate pages: an overview with a quotation and an interactive issue-tree map, a point of view on consulting and transformation, case studies with before-and-after visuals, leadership, credentials with verification links, interests, a cover letter and the full résumé. Black and white with deep burgundy and violet accents and serif headings. Also called a hyperdoc, interactive CV or consulting portfolio.">
+<meta name="description" content="Mohammed El Himar: data, AI and digital transformation. Interactive profile, case studies, cover letter and résumé.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* White paper, pure black ink. Burgundy marks the figures that matter; violet only traces a selected path. Newsreader speaks, Hanken Grotesk works. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#050505);--ink:light-dark(#000,#f1f0f2);--mute:light-dark(#5e5c60,#a29fa6);--rule:light-dark(#dedce0,#2b292e);--soft:light-dark(#f7f6f8,#0e0d10);--dot:light-dark(#e2e0e4,#1f1d22);--wine:light-dark(#6e1931,#d0718b);--wine2:light-dark(#efe3e7,#2a1219);--plum:light-dark(#43256e,#ae94de);--root:light-dark(#000,#141117);--serif:"Newsreader",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--wine);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--wine)}
+button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;margin:0;max-width:20em}
+.sf{font:400 clamp(19px,1.9vw,22px)/1.5 var(--serif);margin:22px 0 0;max-width:36em}
+.ph{padding:clamp(44px,7vw,88px) 0 clamp(28px,4vw,48px);border-bottom:1px solid var(--rule)}
+.page[hidden]{display:none}.page{animation:in .35s ease}@keyframes in{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ink)}
+.nav .wrap{display:flex;align-items:center;gap:28px;min-height:60px}
+.brand{font:500 20px/1 var(--serif);text-decoration:none;white-space:nowrap}
+.tabs{display:flex;gap:4px;font-size:15px;margin-left:auto;white-space:nowrap;scrollbar-width:none}
+.tabs a{text-decoration:none;padding:18px 10px 16px;border-bottom:2px solid transparent;color:var(--mute)}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--wine)}
+@media(max-width:980px){.nav .wrap{flex-wrap:wrap;gap:0;padding-top:12px}.brand{width:100%}.tabs{margin-left:-10px;width:calc(100% + 10px)}.tabs a{padding:12px 10px}}
+</style>
+<nav class="nav" aria-label="Pages">
+  <div class="wrap">
+    <a class="brand" href="#overview">Mohammed El Himar</a>
+    <div class="tabs scroll" id="tabs">
+      <a href="#overview">Overview</a><a href="#perspective">Perspective</a><a href="#work">Work</a><a href="#leadership">Leadership</a><a href="#credentials">Credentials</a><a href="#beyond">Beyond work</a><a href="#letter">Cover letter</a><a href="#resume">Résumé</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ============ OVERVIEW ============ -->
+<section class="page" data-p="overview" data-title="Overview">
+  <style>
+  .qb{position:relative;background:#000;color:#fff;overflow:hidden;padding:clamp(64px,10vw,128px) 0 clamp(56px,8vw,104px)}
+  .qb svg{position:absolute;inset:0;width:100%;height:100%}
+  .qb path{fill:none;stroke-width:1}
+  .qb blockquote{position:relative;margin:0;max-width:920px;padding-left:clamp(0px,8vw,110px)}
+  .qb .mk{position:absolute;left:0;top:-.3em;font:300 clamp(120px,16vw,200px)/1 var(--serif);color:#9b2c4b}
+  .qb p{margin:0;font:300 clamp(32px,4.8vw,58px)/1.12 var(--serif);letter-spacing:-.01em}
+  .qb p span{display:block;margin-top:18px;font:italic 300 clamp(20px,2.4vw,28px)/1.35 var(--serif);color:#cfcbd3}
+  .qb footer{display:flex;align-items:center;gap:14px;margin-top:34px;font-size:15px;color:#cfcbd3}
+  .qb footer::before{content:"";width:48px;height:1px;background:#9b2c4b}
+  @media(max-width:640px){.qb .mk{position:static;display:block;height:.42em;margin-bottom:6px}}
+  </style>
+  <div class="qb">
+    <svg id="river" aria-hidden="true"></svg>
+    <div class="wrap">
+      <blockquote>
+        <span class="mk" aria-hidden="true">“</span>
+        <p>No one ever steps in the same river twice.<span>For it is not the same river, and they are not the same person.</span></p>
+        <footer>Heraclitus</footer>
+      </blockquote>
+    </div>
+  </div>
+
+  <style>
+  .intro{padding:clamp(40px,6vw,72px) 0 clamp(32px,4vw,48px)}
+  .intro .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px 64px;align-items:end}
+  .intro h1{font:500 clamp(40px,6.2vw,72px)/1 var(--serif);letter-spacing:-.02em;margin:0 0 20px}
+  .lede{font:400 clamp(19px,1.9vw,22px)/1.5 var(--serif);margin:0;max-width:34em}
+  .lede b{font-weight:500;color:var(--wine)}
+  .facts{list-style:none;margin:0;padding:0 0 0 24px;font-size:15px;display:grid;gap:7px;border-left:1px solid var(--rule)}
+  .facts span{color:var(--mute);display:inline-block;width:5.4em}
+  @media(max-width:760px){.intro .wrap{grid-template-columns:minmax(0,1fr)}.facts{border-left:0;padding:16px 0 0;border-top:1px solid var(--rule)}}
+  </style>
+  <div class="intro">
+    <div class="wrap">
+      <div>
+        <h1>Mohammed El Himar</h1>
+        <p class="lede">I’m a final-year engineering student in Big Data &amp; Cloud Computing at ENSET Mohammedia. My best work so far has happened where a business question meets data: taking a problem nobody has quite framed yet, giving it structure, and making it something a team can act on. I’m looking for an <b>end-of-studies internship in consulting, data and AI transformation.</b></p>
+      </div>
+      <ul class="facts">
+        <li><span>Based in</span>Casablanca, Morocco</li>
+        <li><span>Email</span><a href="mailto:mohammed.elhimar04@gmail.com">mohammed.elhimar04@gmail.com</a></li>
+        <li><span>Phone</span><a href="tel:+212623822429">+212 6 23 82 24 29</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohammed-el-himar" target="_blank" rel="noopener">mohammed-el-himar</a></li>
+        <li><span>Credly</span><a href="https://www.credly.com/users/mohammed-el-himar" target="_blank" rel="noopener">mohammed-el-himar</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <style>
+  .bar{border-top:1px solid var(--ink)}
+  .bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}
+  .bar h2{font:500 20px/1.2 var(--serif);margin:0 8px 0 0}
+  .tools{display:flex;gap:6px}
+  .tools button,.btn{min-height:40px;min-width:40px;padding:0 14px;background:var(--bg);border:1px solid var(--rule);cursor:pointer;font-size:14px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+  .tools button:hover,.btn:hover{border-color:var(--ink);color:var(--ink)}
+  .hint{color:var(--mute);font-size:14px;margin:0 0 0 auto}
+  .map{position:relative;height:clamp(480px,74vh,860px);overflow:hidden;background-color:var(--soft);background-image:radial-gradient(var(--dot) 1px,transparent 1.2px);background-size:22px 22px;border-top:1px solid var(--rule);border-bottom:1px solid var(--ink);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+  .map.drag{cursor:grabbing}
+  .world{position:absolute;left:0;top:0;transform-origin:0 0}
+  .world svg{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none}
+  .world path{fill:none;stroke:light-dark(#b9b6bd,#46424b);stroke-width:1}
+  .world path.on{stroke:var(--plum);stroke-width:1.75}
+  .nd{position:absolute;left:0;top:0;display:block;text-align:left;cursor:pointer;background:var(--bg);border:1px solid var(--rule);padding:12px 14px;text-decoration:none;color:var(--ink)}
+  .nd:hover{border-color:var(--ink);color:var(--ink)}
+  .root{width:300px;background:var(--root);color:#fff;border-color:var(--root);padding:22px 22px 20px;cursor:default}
+  .root:hover{border-color:var(--wine);color:#fff}
+  .root .nm{display:block;font:500 27px/1.05 var(--serif);white-space:nowrap}
+  .root .sb{display:block;margin-top:10px;font-size:14px;color:#c9c6cc}
+  .br{width:220px;display:flex;align-items:center;gap:10px;padding:13px 14px}
+  .br .bt{font:500 20px/1.15 var(--serif);flex:1}
+  .br .ct{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+  .br .tg{width:22px;height:22px;border:1px solid var(--rule);position:relative;flex:none}
+  .br .tg::before,.br .tg::after{content:"";position:absolute;left:5px;right:5px;top:10px;height:1px;background:var(--ink)}
+  .br .tg::after{transform:rotate(90deg);transition:transform .25s}
+  .br[aria-expanded=true] .tg::after{transform:rotate(0)}
+  .br[aria-expanded=true]{border-color:var(--ink)}
+  .lf{width:310px}
+  .lf .lt{display:block;font-weight:600;font-size:15px;line-height:1.3}
+  .lf .lo{display:block;font-size:13.5px;color:var(--mute);margin-top:2px;line-height:1.35}
+  .lf .lm{display:block;margin-top:8px;font:500 17px/1.2 var(--serif);color:var(--wine)}
+  .lf.sel{border-color:var(--wine);box-shadow:inset 3px 0 0 var(--wine)}
+  .lf.go{background:var(--wine2);border-color:transparent}
+  .note{position:absolute;top:16px;right:16px;bottom:16px;width:min(400px,calc(100% - 32px));background:var(--bg);border:1px solid var(--ink);display:flex;flex-direction:column;cursor:auto;user-select:text;-webkit-user-select:text;box-shadow:0 18px 50px light-dark(rgba(20,0,10,.12),rgba(0,0,0,.6))}
+  .note[hidden]{display:none}
+  .nh{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 20px;border-bottom:1px solid var(--rule)}
+  .nh p{margin:0;flex:1;font-size:14px;color:var(--mute)}
+  .nb{padding:22px 22px 26px;overflow:auto;touch-action:pan-y}
+  .nb h3{font:500 27px/1.12 var(--serif);margin:0 0 8px}
+  .nb .org{margin:0;color:var(--mute);font-size:15px}
+  .nb .fig{margin:20px 0 6px;font:500 34px/1.05 var(--serif);color:var(--wine)}
+  .nb .figl{margin:0 0 4px;font-size:14px;color:var(--mute)}
+  .nb ul{margin:20px 0 0;padding:0 0 0 1.1em;display:grid;gap:10px;font-size:15.5px}
+  .nb li::marker{color:var(--wine)}
+  .nb .cl{list-style:none;padding:0;gap:0}.nb .cl li{padding:10px 0;border-top:1px solid var(--rule)}.nb .cl small{display:block;color:var(--mute);font-size:13.5px}
+  .nb .more{display:inline-block;margin-top:22px;font-weight:500}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none}
+  .nb .tags{display:flex;padding:0;gap:6px}
+  .tags li{border:1px solid var(--rule);padding:3px 10px;font-size:13.5px}
+  @media(max-width:700px){.hint{display:none}.map{height:68vh}.note{top:auto;left:0;right:0;bottom:0;width:auto;max-height:62%;border-width:1px 0 0}}
+  </style>
+  <div class="bar">
+    <div class="wrap">
+      <h2>The profile map</h2>
+      <div class="tools">
+        <button id="all" type="button">Expand all</button>
+        <button id="fit" type="button">Fit</button>
+        <button id="zo" type="button" aria-label="Zoom out">−</button>
+        <button id="zi" type="button" aria-label="Zoom in">+</button>
+      </div>
+      <p class="hint">Drag to move. Ctrl + scroll or pinch to zoom. Open a branch, then an item to read its note.</p>
+    </div>
+  </div>
+  <div class="map" id="map">
+    <div class="world" id="world"><svg id="lines" aria-hidden="true"></svg></div>
+    <aside class="note" id="note" hidden aria-live="polite">
+      <div class="nh"><p id="nk"></p><button class="btn" id="copy" type="button">Copy text</button><button class="btn" id="close" type="button" aria-label="Close note">×</button></div>
+      <div class="nb" id="nb"></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ PERSPECTIVE ============ -->
+<section class="page" data-p="perspective" data-title="Perspective" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">Transformation is a question about how an organisation works before it is a question about technology</h2>
+    <p class="sf">Data and AI only create value once an organisation can see how work really flows today: who decides, where hand-offs pile up, which numbers people trust and which they quietly rebuild in a spreadsheet. That is the part of consulting I want to be good at. Listen widely before proposing anything, structure the problem until the options become obvious, put numbers on what would change, and stay close through delivery so the new way of working outlasts the project team. An engineer’s rigour helps; the real test is whether the client runs differently, and better, a year later.</p>
+  </div></div>
+
+  <style>
+  .sec{padding:clamp(40px,6vw,72px) 0;border-bottom:1px solid var(--rule)}
+  .sec h3{font:500 clamp(26px,3vw,34px)/1.15 var(--serif);margin:0 0 8px}
+  .sec .sub{color:var(--mute);margin:0 0 34px;max-width:44em}
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+  .steps li{position:relative;padding:44px 26px 0 0;counter-increment:s}
+  .steps li::before{content:counter(s);position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;border:1px solid var(--ink);background:var(--bg);display:grid;place-items:center;font:500 15px/1 var(--serif);z-index:1}
+  .steps li::after{content:"";position:absolute;top:15px;left:30px;right:0;height:1px;background:var(--ink)}
+  .steps li:last-child::after{background:linear-gradient(90deg,var(--ink),transparent)}
+  .steps li:first-child::before{background:var(--wine);border-color:var(--wine);color:#fff}
+  .steps h4{font:500 24px/1.2 var(--serif);margin:0 0 8px}
+  .steps p{margin:0 0 14px;color:var(--ink)}
+  .steps .ev{border-top:1px solid var(--rule);padding-top:12px;font-size:14.5px;color:var(--mute)}
+  .steps .ev b{color:var(--ink);font-weight:600}
+  @media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 32px 50px}.steps li::after{top:30px;bottom:0;left:15px;right:auto;width:1px;height:auto}.steps li:last-child::after{display:none}}
+  .sectors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}@media(max-width:860px){.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.sectors{grid-template-columns:minmax(0,1fr)}}
+  .sectors div{padding:20px 20px 22px 0;border-bottom:1px solid var(--rule)}
+  .sectors b{display:block;font:500 22px/1.2 var(--serif)}
+  .sectors span{color:var(--mute);font-size:14.5px}
+  </style>
+  <div class="sec"><div class="wrap">
+    <h3>How I approach a transformation</h3>
+    <p class="sub">Four moves I keep coming back to, each one tied to something I’ve actually done.</p>
+    <ol class="steps">
+      <li><h4>Diagnose</h4><p>Map the current state with the people who live in it, and size the market or the problem before solving it.</p><p class="ev"><b>SOMASTEEL:</b> interviews across procurement, finance and operations. <b>Exceev:</b> a benchmark of 13 competing health solutions.</p></li>
+      <li><h4>Design</h4><p>Turn needs and constraints into rules, flows and data models that a team can build against.</p><p class="ev"><b>Atos:</b> validation rules across 18 CRM fields. <b>Exceev:</b> GDPR, HIPAA and HL7/FHIR turned into compliance rules.</p></li>
+      <li><h4>Deliver</h4><p>Build the simplest thing that hits the target, measure it honestly, and compare options before committing.</p><p class="ev"><b>Atos:</b> 3 LLMs benchmarked, the best one fine-tuned. <b>SOMASTEEL:</b> platform taken through testing.</p></li>
+      <li><h4>Sustain</h4><p>Hand over properly and build the capability to keep it running after the project ends.</p><p class="ev"><b>SOMASTEEL:</b> handover and stakeholder support. <b>AWS Cloud Club:</b> 10+ workshops for 300+ students.</p></li>
+    </ol>
+  </div></div>
+  <div class="sec"><div class="wrap">
+    <h3>Sectors I’ve worked on</h3>
+    <p class="sub">Different industries, the same pattern: a business question, messy data, and a decision that needs to be made.</p>
+    <div class="sectors">
+      <div><b>Telecom</b><span>CRM data quality for an operator’s marketing team, at Atos</span></div>
+      <div><b>Healthcare</b><span>Market benchmark and an interoperable record prototype, at Exceev Consulting</span></div>
+      <div><b>Industry</b><span>Procurement approval redesign for SOMASTEEL</span></div>
+      <div><b>Insurance</b><span>AI voice agent for claims support, Capgemini hackathon</span></div>
+      <div><b>Fintech</b><span>Buy-now-pay-later for small merchants, Africa Fintech Hackathon</span></div>
+      <div><b>Finance</b><span>Real-time pipeline feeding financial KPI dashboards</span></div>
+    </div>
+  </div></div>
+  <div class="pn wrap"></div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="page" data-p="work" data-title="Work" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">Four pieces of work, told as the question, the approach and what changed</h2>
+    <p class="sf">Two internships and two projects. In each one, the part I enjoyed most was the same: structuring an unclear problem and making it actionable.</p>
+  </div></div>
+
+  <style>
+  .case{padding:clamp(40px,6vw,72px) 0;border-bottom:1px solid var(--rule)}
+  .case .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(32px,5vw,72px);align-items:start}
+  .case .meta{margin:0 0 10px;color:var(--mute);font-size:15px}
+  .case h3{font:500 clamp(26px,3vw,36px)/1.12 var(--serif);margin:0 0 24px}
+  .case dl{margin:0}
+  .case dt{font-weight:600;font-size:15px}
+  .case dd{margin:2px 0 16px;max-width:36em}
+  .vis{border:1px solid var(--rule);background:var(--soft);padding:clamp(20px,3vw,32px)}
+  .vis h4{margin:0 0 20px;font:500 19px/1.3 var(--serif)}
+  .vis .cap{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+  .bars{display:grid;gap:16px}
+  .bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:14.5px}
+  .bars i{grid-column:1/-1;height:12px;background:var(--dot);position:relative}
+  .bars i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--c,var(--ink))}
+  .bars b{font:500 18px/1 var(--serif);color:var(--c,var(--ink))}
+  .ho{display:grid;gap:18px}
+  .ho p{margin:0 0 8px;font-size:14.5px;display:flex;justify-content:space-between}
+  .ho p b{font:500 18px/1 var(--serif)}
+  .ho .row{display:flex;gap:6px;align-items:center}
+  .ho .row span{flex:1;max-width:44px;aspect-ratio:1;border:1px solid var(--ink);background:var(--bg)}
+  .ho .row.after span{background:var(--wine);border-color:var(--wine)}
+  .flow{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .flow li{position:relative;padding:0 0 18px 28px}
+  .flow li::before{content:"";position:absolute;left:4px;top:7px;width:9px;height:9px;border:1px solid var(--ink);background:var(--bg);border-radius:50%;z-index:1}
+  .flow li::after{content:"";position:absolute;left:8px;top:16px;bottom:-6px;width:1px;background:var(--ink)}
+  .flow li:last-child{padding-bottom:0}.flow li:last-child::after{display:none}
+  .flow li:last-child::before{background:var(--wine);border-color:var(--wine)}
+  .flow b{font-weight:600}.flow span{color:var(--mute);font-size:14.5px;margin-left:6px}
+  .layers{display:flex;gap:4px;margin:8px 0 0 28px;max-width:320px}
+  .layers span{flex:1;padding:6px 8px;font-size:13px;text-align:center;border:1px solid var(--rule)}
+  .layers span:nth-child(1){background:light-dark(#efe6dc,#2a2118)}.layers span:nth-child(2){background:light-dark(#e7e7ea,#222226)}.layers span:nth-child(3){background:light-dark(#efe1b7,#3a2f12)}
+  @media(max-width:860px){.case .wrap{grid-template-columns:minmax(0,1fr)}}
+  </style>
+
+  <article class="case"><div class="wrap">
+    <div>
+      <p class="meta">Data &amp; AI Intern, Atos IT Services, Casablanca. Jul – Sep 2026</p>
+      <h3>Making a telecom operator’s customer data trustworthy enough to market to</h3>
+      <dl>
+        <dt>The question</dt><dd>The marketing team needed customer records it could rely on. Which fields were wrong, and how do you correct them at scale without breaking the CRM’s schema?</dd>
+        <dt>What I did</dt><dd>Translated marketing’s needs into validation and correction rules across 18 customer fields. Built a hybrid of business rules, reference data and GenAI. Benchmarked 3 LLMs on quality and latency, then fine-tuned the best fit on 2,000 examples.</dd>
+        <dt>What changed</dt><dd>80% field-level accuracy, every output schema-compliant, and exact-record accuracy up from 36% to about 60% after fine-tuning.</dd>
+      </dl>
+    </div>
+    <div class="vis">
+      <h4>Accuracy of corrected customer records</h4>
+      <div class="bars">
+        <div style="--w:36%;--c:var(--mute)"><span>Exact-record accuracy, before fine-tuning</span><b>36%</b><i></i></div>
+        <div style="--w:60%;--c:var(--wine)"><span>Exact-record accuracy, after fine-tuning</span><b>~60%</b><i></i></div>
+        <div style="--w:80%"><span>Field-level accuracy, hybrid solution</span><b>80%</b><i></i></div>
+        <div style="--w:100%"><span>Outputs compliant with the CRM schema</span><b>100%</b><i></i></div>
+      </div>
+      <p class="cap">18 CRM fields covered. Fine-tuning set: 2,000 examples.</p>
+    </div>
+  </div></article>
+
+  <article class="case"><div class="wrap">
+    <div>
+      <p class="meta">Data &amp; Machine Learning Intern, Exceev Consulting, Paris (remote). Jul – Sep 2025</p>
+      <h3>Finding where a new health record product could stand out</h3>
+      <dl>
+        <dt>The question</dt><dd>The digital health market is crowded. Where is the real gap, and what rules would a new product have to respect from day one?</dd>
+        <dt>What I did</dt><dd>Benchmarked 13 competing solutions, then translated GDPR, HIPAA and HL7/FHIR into compliance and interoperability rules. Turned the needs into an 8-table data model and a FHIR REST API, and trained classifiers on health data.</dd>
+        <dt>What changed</dt><dd>A clear gap to aim at, unified records, interoperability and AI, and a working prototype built to the standards that matter in health.</dd>
+      </dl>
+    </div>
+    <div class="vis">
+      <h4>From market scan to working prototype</h4>
+      <ol class="flow">
+        <li><b>13 solutions benchmarked</b><span>across the market</span></li>
+        <li><b>Gap identified</b><span>unified records, interoperability, AI</span></li>
+        <li><b>Rules defined</b><span>GDPR, HIPAA, HL7/FHIR</span></li>
+        <li><b>8-table data model</b><span>exposed as a FHIR REST API</span></li>
+        <li><b>Classifiers trained</b><span>~78% F1 score</span></li>
+      </ol>
+    </div>
+  </div></article>
+
+  <article class="case"><div class="wrap">
+    <div>
+      <p class="meta">Procurement process digitalization, client SOMASTEEL, Casablanca. Feb – May 2025</p>
+      <h3>Taking four manual hand-offs out of an industrial purchasing process</h3>
+      <dl>
+        <dt>The question</dt><dd>Purchase approvals moved by hand between departments. Where exactly did they get stuck, and what would a cleaner circuit look like?</dd>
+        <dt>What I did</dt><dd>Interviewed stakeholders in procurement, finance and operations to map the process end to end. Redesigned the approval journey around role-based routing and traceability, wrote the functional specifications and UML models, and carried the platform through testing and handover.</dd>
+        <dt>What changed</dt><dd>Manual hand-offs fell from 9 to 5, a 44% cut, with every approval now traceable.</dd>
+      </dl>
+    </div>
+    <div class="vis">
+      <h4>Manual hand-offs in the approval journey</h4>
+      <div class="ho">
+        <div><p>Before <b>9</b></p><div class="row"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+        <div><p>After the redesign <b style="color:var(--wine)">5</b></p><div class="row after"><span></span><span></span><span></span><span></span><span></span></div></div>
+      </div>
+      <p class="cap">3 departments interviewed: procurement, finance, operations. Result: −44%.</p>
+    </div>
+  </div></article>
+
+  <article class="case"><div class="wrap">
+    <div>
+      <p class="meta">Data engineering project. Apr – Jun 2026</p>
+      <h3>Getting financial data to analysts as it changes, not the next morning</h3>
+      <dl>
+        <dt>The question</dt><dd>How do you move every change in a transactional database into analysis continuously, while keeping raw, cleaned and business-ready data apart?</dd>
+        <dt>What I did</dt><dd>Built a change-data-capture pipeline from PostgreSQL through Debezium, Kafka and Spark Structured Streaming into an Apache Iceberg lakehouse with Bronze, Silver and Gold layers. Modeled a star schema and exposed it through Trino.</dd>
+        <dt>What changed</dt><dd>SQL analysis and financial KPI dashboards in Superset, fed by a stream instead of a batch.</dd>
+      </dl>
+    </div>
+    <div class="vis">
+      <h4>Pipeline architecture</h4>
+      <ol class="flow">
+        <li><b>PostgreSQL</b><span>source transactions</span></li>
+        <li><b>Debezium</b><span>captures every change</span></li>
+        <li><b>Kafka</b><span>streams the events</span></li>
+        <li><b>Spark Structured Streaming</b><span>processes them</span></li>
+        <li><b>Apache Iceberg lakehouse</b><div class="layers"><span>Bronze</span><span>Silver</span><span>Gold</span></div></li>
+        <li><b>Trino</b><span>star schema for SQL</span></li>
+        <li><b>Superset</b><span>financial KPI dashboards</span></li>
+      </ol>
+    </div>
+  </div></article>
+  <div class="pn wrap"></div>
+</section>
+
+<!-- ============ LEADERSHIP ============ -->
+<section class="page" data-p="leadership" data-title="Leadership" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">Leading small teams against the clock, and teaching what I learn</h2>
+    <p class="sf">Hackathons are compressed consulting engagements: a brief, a jury, a deadline, and a team that has to agree fast on what “done” means. They’re where I learned to split a problem, keep everyone moving and present the result plainly. Running workshops for my club does the rest, since explaining something to 300 people is the quickest way to find out whether I really understand it.</p>
+  </div></div>
+  <style>
+  .lead{padding:clamp(36px,5vw,60px) 0;border-bottom:1px solid var(--rule)}
+  .lead .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px clamp(32px,5vw,72px);align-items:center}
+  .lead .meta{margin:0 0 8px;color:var(--mute);font-size:15px}
+  .lead h3{font:500 clamp(24px,2.8vw,32px)/1.15 var(--serif);margin:0 0 12px}
+  .lead p{margin:0;max-width:34em}
+  .big{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+  .big b{font:400 clamp(48px,6vw,72px)/1 var(--serif);color:var(--wine)}
+  .big span{color:var(--mute);font-size:15px}
+  .dots{display:flex;flex-wrap:wrap;gap:5px}
+  .dots i{width:12px;height:12px;border-radius:50%;border:1px solid light-dark(#bdb9c1,#4a464f)}
+  .dots i.t{background:light-dark(#d9c4cb,#4a2230);border-color:transparent}
+  .dots i.h{background:var(--wine);border-color:var(--wine);transform:scale(1.35)}
+  .dots.sm i{width:7px;height:7px;gap:3px}
+  .dcap{margin-top:12px;font-size:13.5px;color:var(--mute)}
+  @media(max-width:860px){.lead .wrap{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <article class="lead"><div class="wrap">
+    <div>
+      <p class="meta">Team lead, National GenAI &amp; Agentic AI Hackathon, Capgemini Morocco. Feb 2026</p>
+      <h3>An AI voice agent for insurance claims, and the Special Jury Prize</h3>
+      <p>I led a team of 5 to build a voice agent that handles insurance customer support on its own: filing a claim and tracking a file. We finished 4th of 93 teams and won the Special Jury Prize.</p>
+    </div>
+    <div class="vis"><div class="big"><b>4th</b><span>of 93 teams</span></div><div class="dots" data-n="93" data-h="4"></div><p class="dcap">Each circle is a team. Ours is filled.</p></div>
+  </div></article>
+  <article class="lead"><div class="wrap">
+    <div>
+      <p class="meta">AI &amp; Data Technical Lead, AWS Cloud Club, ENSET Mohammedia. Nov 2025 – present</p>
+      <h3>Running the AI and data track of a student cloud club</h3>
+      <p>I design and deliver the club’s AI and data content: more than 10 workshops and bootcamps so far, reaching more than 300 students.</p>
+    </div>
+    <div class="vis"><div class="big"><b>300+</b><span>students through 10+ workshops and bootcamps</span></div><div class="dots sm" data-n="300"></div></div>
+  </div></article>
+  <article class="lead"><div class="wrap">
+    <div>
+      <p class="meta">Team member, Africa Fintech Hackathon, Rabat Business School – UIR. Mar 2026</p>
+      <h3>Buy-now-pay-later for small merchants</h3>
+      <p>Our product gave small merchants a way to offer deferred payment. We reached the final, in the top 10 of 36 teams, and placed 6th overall.</p>
+    </div>
+    <div class="vis"><div class="big"><b>6th</b><span>of 36 teams, finalist</span></div><div class="dots" data-n="36" data-h="6" data-t="10"></div><p class="dcap">Shaded: the 10 finalists. Filled: our team.</p></div>
+  </div></article>
+  <div class="pn wrap"></div>
+</section>
+
+<!-- ============ CREDENTIALS ============ -->
+<section class="page" data-p="credentials" data-title="Credentials" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">An engineering degree, and the credentials I added to it</h2>
+    <p class="sf">A state engineering degree gives me the technical base. The certifications I picked since then lean toward strategy and consulting on one side, and data, cloud and security on the other. Every credential below links to its verification page.</p>
+  </div></div>
+  <style>
+  .edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(32px,5vw,72px)}
+  .edu h4{font:500 24px/1.2 var(--serif);margin:0 0 6px}
+  .edu .meta{margin:0 0 14px;color:var(--mute);font-size:15px}
+  .edu p{margin:0 0 14px}
+  @media(max-width:860px){.edu{grid-template-columns:minmax(0,1fr)}}
+  .cg{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:12px 48px;padding:26px 0;border-top:1px solid var(--rule)}
+  .cg:first-of-type{border-top:1px solid var(--ink)}
+  .cg h4{font:500 21px/1.25 var(--serif);margin:0}
+  .cg h4 small{display:block;font:400 14px/1.4 var(--sans);color:var(--mute);margin-top:4px}
+  .cl2{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+  .cl2 li{border:1px solid var(--rule);padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+  .cl2 b{font-weight:600;font-size:15px;line-height:1.35}
+  .cl2 span{color:var(--mute);font-size:14px}
+  .cl2 a{margin-top:auto;padding-top:8px;font-size:14px;font-weight:500;align-self:flex-start}
+  .cl2 em{margin-top:auto;padding-top:8px;font-size:13.5px;color:var(--mute);font-style:normal}
+  @media(max-width:700px){.cg{grid-template-columns:minmax(0,1fr)}}
+  .tk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px}
+  .tk h4{font:500 20px/1.25 var(--serif);margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+  </style>
+  <div class="sec"><div class="wrap">
+    <h3>Education</h3>
+    <p class="sub">Strong on the technical side, with the information-systems strategy and governance courses that matter for consulting.</p>
+    <div class="edu">
+      <div>
+        <h4>State Engineering Degree, Big Data &amp; Cloud Computing</h4>
+        <p class="meta">ENSET Mohammedia. Expected June 2027</p>
+        <div class="vis"><div class="big"><b>3rd</b><span>of 40 in my class</span></div><div class="dots" data-n="40" data-h="3"></div></div>
+      </div>
+      <div>
+        <h4>Relevant coursework</h4>
+        <p class="meta">The business side of the degree</p>
+        <ul class="tags"><li>Project management</li><li>SDLC</li><li>IS strategy</li><li>IS audit &amp; governance</li><li>Operations research</li></ul>
+        <h4 style="margin-top:30px">University Diploma (DEUG), Mathematics &amp; Computer Science</h4>
+        <p class="meta">Hassan II University, Faculty of Sciences Aïn Chock, Casablanca. June 2024, with honours</p>
+      </div>
+    </div>
+  </div></div>
+  <div class="sec"><div class="wrap">
+    <h3>Certifications</h3>
+    <p class="sub">All of them are also on <a href="https://www.credly.com/users/mohammed-el-himar" target="_blank" rel="noopener">my Credly wallet</a> or <a href="https://www.linkedin.com/in/mohammed-el-himar" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    <div id="certs"></div>
+  </div></div>
+  <div class="sec"><div class="wrap">
+    <h3>Toolkit</h3>
+    <p class="sub">What I reach for, from first interview to final dashboard.</p>
+    <div class="tk" id="tk"></div>
+  </div></div>
+  <div class="pn wrap"></div>
+</section>
+
+<!-- ============ BEYOND ============ -->
+<section class="page" data-p="beyond" data-title="Beyond work" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">Guitar, cooking and poker, and what each of them keeps teaching me</h2>
+    <p class="sf">Outside work, three things take most of my time. The guitar taught me that progress is mostly repetition no one sees: the same passage, a little slower, until it’s clean. Cooking is the closest thing I have to running a small operation: everything prepared before the heat goes on, tasting as I go, adjusting to what’s actually in the pan rather than what the recipe promised. And poker is a regular lesson in deciding with incomplete information: weigh the odds, read the table, commit, and judge the decision separately from the result. Whatever time is left goes to hackathons and to problems that are fun to code.</p>
+  </div></div>
+  <style>
+  .hob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+  .hob div{padding:30px 28px 34px 0}
+  .hob div+div{padding-left:28px;border-left:1px solid var(--rule)}
+  .hob svg{width:84px;height:84px;display:block;margin-bottom:18px}
+  .hob svg *{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+  .hob svg .w{stroke:var(--wine)}
+  .hob h4{font:500 24px/1.2 var(--serif);margin:0 0 8px}
+  .hob p{margin:0;color:var(--mute)}
+  @media(max-width:860px){.hob{grid-template-columns:minmax(0,1fr)}.hob div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
+  .lang{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));border-top:1px solid var(--ink)}
+  .lang div{padding:20px 20px 22px 0;border-bottom:1px solid var(--rule)}
+  .lang b{display:block;font:500 24px/1.2 var(--serif)}
+  .lang span{color:var(--mute);font-size:14.5px}
+  </style>
+  <div class="sec"><div class="wrap">
+    <div class="hob">
+      <div>
+        <svg viewBox="0 0 84 84" aria-hidden="true"><path d="M17 14h50" style="stroke-width:3"/><path d="M17 14v58M27 14v58M37 14v58M47 14v58M57 14v58M67 14v58M17 29h50M17 43h50M17 57h50M17 72h50"/><circle class="w" cx="57" cy="22" r="4" style="fill:var(--wine)"/><circle class="w" cx="37" cy="36" r="4" style="fill:var(--wine)"/><circle class="w" cx="47" cy="36" r="4" style="fill:var(--wine)"/><path d="M14 5l6 6M20 5l-6 6"/><circle cx="27" cy="8" r="3"/><circle cx="67" cy="8" r="3"/></svg>
+        <h4>Guitar</h4><p>Practice nobody sees, until the passage is clean. Pictured: an A minor chord.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 84 84" aria-hidden="true"><path d="M12 44h46a0 0 0 0 1 0 0v4c0 9-7 16-16 16H28c-9 0-16-7-16-16v-4z"/><path d="M58 47h16"/><path class="w" d="M26 36c0-4 4-4 4-8M36 36c0-4 4-4 4-8M46 36c0-4 4-4 4-8"/></svg>
+        <h4>Cooking</h4><p>Prepare first, taste often, adjust to what’s in front of you.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 84 84" aria-hidden="true"><rect x="16" y="22" width="30" height="42" rx="3" transform="rotate(-12 31 43)"/><rect x="36" y="18" width="30" height="42" rx="3" transform="rotate(10 51 39)"/><path class="w" d="M51 31c-3-4-9-1-6 4l6 7 6-7c3-5-3-8-6-4z"/></svg>
+        <h4>Poker</h4><p>Odds, reads, commitment, and an honest review afterwards.</p>
+      </div>
+    </div>
+  </div></div>
+  <div class="sec"><div class="wrap">
+    <h3>Languages</h3>
+    <p class="sub">I work comfortably in French and English.</p>
+    <div class="lang">
+      <div><b>Arabic</b><span>Native</span></div>
+      <div><b>French</b><span>Fluent</span></div>
+      <div><b>English</b><span>Fluent, EF SET 73/100 (C2 Proficient). <a href="https://cert.efset.org/en/8eCVMY" target="_blank" rel="noopener">View certificate</a></span></div>
+    </div>
+  </div></div>
+  <div class="pn wrap"></div>
+</section>
+
+<!-- ============ LETTER ============ -->
+<section class="page" data-p="letter" data-title="Cover letter" hidden>
+  <style>
+  .lw{padding:clamp(32px,5vw,64px) 0 clamp(40px,6vw,80px);background:var(--soft)}
+  .lbar{max-width:820px;margin:0 auto 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .lbar h2{font:500 24px/1.2 var(--serif);margin:0}
+  .sheet{max-width:820px;margin:0 auto;background:var(--bg);border:1px solid var(--rule);box-shadow:0 30px 60px -30px light-dark(rgba(40,0,20,.25),rgba(0,0,0,.8));padding:clamp(28px,7vw,80px) clamp(22px,8vw,88px)}
+  .lh{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 32px;padding-bottom:22px;border-bottom:1px solid var(--ink);margin-bottom:36px}
+  .lh b{font:500 28px/1.1 var(--serif)}
+  .lh p{margin:0;font-size:14px;color:var(--mute);text-align:right}
+  .sheet .sj{font-weight:600;margin:0 0 22px}
+  .sheet .body p{font:400 18.5px/1.65 var(--serif);margin:0 0 18px}
+  .sign{margin-top:34px}.sign b{display:block;font:500 22px/1.2 var(--serif);margin-top:20px}
+  @media(max-width:600px){.lh p{text-align:left}}
+  </style>
+  <div class="lw"><div class="wrap">
+    <div class="lbar"><h2>Cover letter</h2><button class="btn" id="lcopy" type="button">Copy letter</button></div>
+    <article class="sheet" id="letterText">
+      <div class="lh"><b>Mohammed El Himar</b><p>Casablanca, Morocco<br>mohammed.elhimar04@gmail.com<br>+212 6 23 82 24 29</p></div>
+      <p class="sj">Application for an end-of-studies internship in consulting</p>
+      <div class="body">
+        <p>Dear Hiring Team,</p>
+        <p>I am a final-year engineering student in Big Data &amp; Cloud Computing at ENSET Mohammedia, and I am applying for a 4- to 6-month end-of-studies internship in consulting. What draws me to the role is the chance to contribute as a full member of a project team from day one, across a wide range of sectors and business problems.</p>
+        <p>My most rewarding work so far has been where business questions meet data. For SOMASTEEL, I interviewed stakeholders across procurement, finance and operations to map the purchasing process, then redesigned the approval workflow, cutting manual hand-offs from 9 to 5. At Exceev Consulting, I benchmarked 13 digital health solutions and identified a gap in interoperability and AI integration. At Atos, I translated a telecom operator’s business needs into data-quality rules for its CRM. Each time, the part I enjoyed most was structuring an unclear problem and making it actionable.</p>
+        <p>I know consulting will ask more of me: sharper synthesis, stronger business judgment and confidence in front of clients. That is precisely why I want to learn alongside experienced consultants. I learn quickly, work comfortably in both French and English, and bring an engineer’s analytical rigour along with the teamwork I built during hackathons and case competitions.</p>
+        <p>I would welcome the opportunity to discuss how I could contribute to your teams. Thank you for your time and consideration.</p>
+      </div>
+      <div class="sign"><span>Sincerely,</span><b>Mohammed El Himar</b></div>
+    </article>
+  </div></div>
+  <div class="pn wrap"></div>
+</section>
+
+<!-- ============ RESUME ============ -->
+<section class="page" data-p="resume" data-title="Résumé" hidden>
+  <style>
+  .rw{padding:clamp(32px,5vw,64px) 0 clamp(40px,6vw,80px);background:var(--soft)}
+  .rw .lbar{max-width:900px}
+  .paper{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--rule);box-shadow:0 30px 60px -30px light-dark(rgba(40,0,20,.25),rgba(0,0,0,.8))}
+  .paper img{display:block;width:100%;height:auto}
+  .rt{max-width:900px;margin:22px auto 0}
+  .rt summary{cursor:pointer;font-weight:500;padding:10px 0}
+  .ol .sx{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:12px 36px;padding:26px 0;border-top:1px solid var(--rule)}
+  .ol h3{font:500 22px/1.2 var(--serif);margin:0}
+  .ent+.ent{margin-top:22px}
+  .eh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;align-items:baseline}
+  .eh h4{margin:0;font-size:16.5px;font-weight:600;line-height:1.35}
+  .eh span{color:var(--mute);font-size:14.5px}
+  .eo{margin:2px 0 0;color:var(--mute);font-size:15px}
+  .ent ul{margin:8px 0 0;padding-left:1.1em;display:grid;gap:5px}.ent li::marker{color:var(--wine)}
+  .kv{margin:0}.kv+.kv{margin-top:10px}.kv b{font-weight:600}
+  @media(max-width:700px){.ol .sx{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <div class="rw"><div class="wrap">
+    <div class="lbar"><h2>Résumé</h2></div>
+    <div class="paper"><img src="resume.webp" width="1406" height="1988" alt="Mohammed El Himar’s one-page résumé: education, work experience, projects, leadership, skills, certifications and languages." loading="lazy"></div>
+    <details class="rt"><summary>Read the résumé as text</summary><div class="ol" id="outline"></div></details>
+  </div></div>
+  <div class="pn wrap"></div>
+</section>
+</main>
+
+<style>
+.pn{display:flex;justify-content:space-between;gap:16px;padding-top:32px;padding-bottom:40px;flex-wrap:wrap}
+.pn a{display:flex;flex-direction:column;text-decoration:none;min-width:200px;padding:14px 0}
+.pn a small{color:var(--mute);font-size:14px}
+.pn a span{font:500 24px/1.2 var(--serif)}
+.pn a:hover span{color:var(--wine)}
+.pn .nx{text-align:right;margin-left:auto}
+.foot{background:#000;color:#fff;padding:clamp(40px,6vw,64px) 0}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px;align-items:end}
+.foot p{margin:0;font:400 clamp(22px,2.6vw,30px)/1.25 var(--serif);max-width:22em}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:15px;color:#d6d3d9}
+.foot a{color:#fff;text-decoration-color:#9b2c4b}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <p>Open to an end-of-studies internship in consulting, data and AI transformation.</p>
+    <ul>
+      <li><a href="mailto:mohammed.elhimar04@gmail.com">mohammed.elhimar04@gmail.com</a></li>
+      <li>+212 6 23 82 24 29</li>
+      <li><a href="https://www.linkedin.com/in/mohammed-el-himar" target="_blank" rel="noopener">linkedin.com/in/mohammed-el-himar</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+const CB='https://www.credly.com/badges/';
+const CERTS=[
+ {g:'Strategy & consulting',d:'How consultants structure and solve problems',items:[
+  {t:'McKinsey.org Forward Program',org:'McKinsey.org',when:'Dec 2026',href:CB+'b863aad5-86dc-404b-8956-decbad9bbba4'},
+  {t:'Introduction to Strategy Consulting Job Simulation',org:'BCG, via Forage',when:'Sep 2026',href:'https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/4Rfzeut8gXmNwfxXv_SKZxezskWgmFjRvj9_69c05f0e574bd1e8118644f8_1790641048858_completion_certificate.pdf'},
+  {t:'GenAI Job Simulation',org:'BCG',when:'Dec 2026'}]},
+ {g:'Data & AI',d:'Data engineering, analytics and machine learning',items:[
+  {t:'AWS Academy Graduate, Data Engineering',org:'Amazon Web Services',when:'May 2026',href:CB+'6fae79bc-b3ea-44ab-a8c1-9d346cc3148f'},
+  {t:'Data Analytics Essentials',org:'Cisco',when:'May 2026',href:CB+'982a5181-b300-455d-b6f5-b1791cca37bc'},
+  {t:'Advanced Learning Algorithms',org:'DeepLearning.AI, via Coursera',when:'May 2026',href:'https://www.coursera.org/account/accomplishments/records/K802R1GCJYOY'},
+  {t:'Machine Learning Specialization',org:'DeepLearning.AI',when:'Dec 2025'},
+  {t:'Python Essentials 1',org:'Cisco',when:'Dec 2024',href:CB+'99ef3947-25ab-4abd-b817-6aefa623f9b4'}]},
+ {g:'Cloud, security & networking',d:'The infrastructure that data and AI run on',items:[
+  {t:'Fortinet NSE 2 Certified in Cybersecurity',org:'Fortinet',when:'Dec 2026',href:CB+'1958e01e-b647-4294-9fef-acbf313eb742'},
+  {t:'Introduction to the Next Generation Firewall 1.0',org:'Fortinet',when:'Dec 2026',href:CB+'4564d822-45ef-4129-8661-5da95ee5281b'},
+  {t:'Fortinet NSE 1 Certified in Cybersecurity',org:'Fortinet',when:'Nov 2026',href:CB+'8c6b6a00-d078-4099-8e54-7db3df21cbd7'},
+  {t:'Fortinet Cybersecurity and Cloud Fundamentals 1.0',org:'Fortinet',when:'Nov 2026',href:CB+'715a44ed-cb0a-4592-9e36-9c67054366d6'},
+  {t:'AWS Academy Graduate, Cloud Foundations',org:'Amazon Web Services',when:'Jan 2026',href:CB+'6aaab689-661f-4d1c-8f0b-60615b962cea'},
+  {t:'Linux Essentials',org:'Cisco',when:'May 2025',href:CB+'84c61a05-ffdb-4f5a-bd18-1fbf036e4677'},
+  {t:'Linux Unhatched',org:'Cisco',when:'May 2025',href:CB+'a3fd22ad-1b48-453d-8051-0c6285769635'},
+  {t:'CCNA: Introduction to Networks',org:'Cisco',when:'Mar 2025',href:CB+'09e78e6d-d9ef-4c55-8ac8-00015c80b5e7'}]},
+ {g:'Community & language',d:'Leadership roles and language level',items:[
+  {t:'AWS SBG Core Team Member',org:'AWS Community',when:'Aug 2026',href:CB+'ea08ca7f-8225-426b-83ff-450cd6268a18'},
+  {t:'AWS Cloud Club Core Team',org:'AWS Community',when:'Feb 2026',href:CB+'63f10f8a-f31c-4a5f-97d1-222bd7488ca0'},
+  {t:'EF SET English Certificate, 73/100 (C2 Proficient)',org:'EF SET',when:'May 2026',href:'https://cert.efset.org/en/8eCVMY'}]}
+];
+const TOOLS=[
+ {t:'Data & BI',items:['SQL','Python (pandas)','Advanced Excel (pivot tables, Power Query, VBA)','Power BI (DAX)','PowerPoint','R']},
+ {t:'Data engineering & AI',items:['ETL/ELT','PySpark','Databricks','dbt','Airflow','Kafka','scikit-learn','XGBoost','TensorFlow','Keras','LLMs','RAG','MCP','LangChain','FastAPI','AWS']},
+ {t:'Product & business analysis',items:['Agile (Scrum, Kanban)','V-model','Requirements gathering','User stories','Functional specifications','UAT','KPI definition','Process modelling (BPMN, UML)']},
+ {t:'Collaboration',items:['Git','Jira','Confluence','Notion','Gantt charts']}
+];
+const ext=h=>h.startsWith('http')?' target="_blank" rel="noopener"':'';
+
+/* ---------- map data ---------- */
+const D={t:'Mohammed El Himar',kids:[
+ {key:'experience',t:'Experience',page:'work',kids:[
+  {t:'Data & AI Intern',org:'Atos IT Services',when:'Jul – Sep 2026',where:'Casablanca, Morocco',m:'36% → ~60%',ml:'exact-record accuracy after fine-tuning',pts:[
+   'Translated a telecom operator’s marketing needs into validation and correction rules across 18 CRM customer fields',
+   'Delivered a hybrid solution combining business rules, reference data and GenAI, reaching 80% field-level accuracy and 100% schema-compliant outputs',
+   'Benchmarked 3 LLMs on quality and latency, then fine-tuned the best-suited one on 2,000 examples, raising exact-record accuracy from 36% to ~60%'],tags:['GenAI','LLM fine-tuning','Data quality','CRM']},
+  {t:'Data & Machine Learning Intern',org:'Exceev Consulting',when:'Jul – Sep 2025',where:'Paris, France (remote)',m:'13 solutions',ml:'benchmarked to find the market gap',pts:[
+   'Benchmarked 13 competing health solutions, revealing a market gap in unified records, interoperability and AI',
+   'Translated GDPR, HIPAA and HL7/FHIR into compliance and interoperability rules for a health record prototype',
+   'Turned needs into an 8-table data model and a FHIR REST API; trained classifiers on health data (~78% F1 score)'],tags:['Market benchmark','Regulation','Data modelling','Machine learning']}
+ ]},
+ {key:'projects',t:'Client & project work',page:'work',kids:[
+  {t:'Procurement process digitalization',org:'Client: SOMASTEEL',when:'Feb – May 2025',where:'Casablanca, Morocco',m:'9 → 5 hand-offs',ml:'manual steps in the approval journey, down 44%',pts:[
+   'Ran requirements interviews with stakeholders across 3 departments (procurement, finance, operations) to map the purchasing process and identify pain points in manual approval workflows',
+   'Redesigned the approval journey (role-based routing, traceability), cutting manual hand-offs from 9 to 5 (−44%)',
+   'Wrote functional specifications and UML models of user interactions and approval circuits, then delivered the platform through testing and handover, supporting stakeholders throughout'],tags:['Process redesign','Stakeholder interviews','Functional specs','UML']},
+  {t:'Real-time financial data pipeline (CDC)',org:'Data engineering project',when:'Apr – Jun 2026',m:'Bronze, Silver, Gold',ml:'lakehouse layers on Apache Iceberg',pts:[
+   'Built a change-data-capture pipeline (PostgreSQL, Debezium, Kafka, Spark Structured Streaming) feeding an Apache Iceberg lakehouse organized in Bronze/Silver/Gold layers',
+   'Modeled a star schema exposed through Trino for SQL analysis and financial KPI dashboards in Superset'],tags:['Kafka','Spark','Iceberg','Trino','Superset']}
+ ]},
+ {key:'leadership',t:'Leadership',page:'leadership',kids:[
+  {t:'Team lead, National GenAI & Agentic AI Hackathon',org:'Capgemini Morocco',when:'Feb 2026',where:'Casablanca, Morocco',m:'4th of 93 teams',ml:'and the Special Jury Prize',pts:[
+   'Ranked 4th out of 93 teams and won the Special Jury Prize, leading a team of 5 to build an AI voice agent automating insurance customer support (claims filing, file tracking)'],tags:['Agentic AI','Voice agent','Team of 5']},
+  {t:'AI & Data Technical Lead',org:'AWS Cloud Club, ENSET Mohammedia',when:'Nov 2025 – present',where:'Mohammedia, Morocco',m:'300+ students',ml:'reached through 10+ workshops and bootcamps',pts:[
+   'Led the AI & data track of a student club, designing and delivering 10+ workshops and bootcamps for 300+ students'],tags:['Teaching','AWS','Community']},
+  {t:'Finalist, Africa Fintech Hackathon',org:'Rabat Business School – UIR',when:'Mar 2026',where:'Rabat, Morocco',m:'Top 10 of 36',ml:'teams, 6th overall',pts:[
+   'Reached the final (top 10 of 36 teams; 6th overall) with a buy-now-pay-later product for small merchants'],tags:['Fintech','Product']}
+ ]},
+ {key:'education',t:'Education',page:'credentials',kids:[
+  {t:'State Engineering Degree, Big Data & Cloud Computing',org:'École Normale Supérieure de l’Enseignement Technique (ENSET)',when:'Expected June 2027',where:'Mohammedia, Morocco',m:'3rd of 40',ml:'class rank',pts:[
+   'Relevant coursework: Project Management, SDLC, IS Strategy, IS Audit & Governance, Operations Research']},
+  {t:'University Diploma (DEUG), Mathematics & Computer Science',org:'Hassan II University, Faculty of Sciences Aïn Chock',when:'June 2024',where:'Casablanca, Morocco',m:'With honours',ml:''}
+ ]},
+ {key:'toolkit',t:'Toolkit',page:'credentials',kids:TOOLS},
+ {key:'certifications',t:'Certifications',page:'credentials',kids:CERTS.map(c=>({t:c.g,certs:c.items}))},
+ {key:'beyond',t:'Beyond work',page:'beyond',kids:[
+  {t:'Languages',items:['Arabic (native)','French (fluent)','English (fluent, EF SET C2)']},
+  {t:'Interests',items:['Guitar','Cooking','Poker','Hackathons and problem-solving']}
+ ]},
+ {key:'documents',t:'Documents',kids:[
+  {t:'Cover letter',org:'Why consulting, in one page',go:'#letter'},
+  {t:'Résumé',org:'The full one-page résumé',go:'#resume'}
+ ]},
+ {key:'contact',t:'Contact',kids:[
+  {t:'Email',org:'mohammed.elhimar04@gmail.com',go:'mailto:mohammed.elhimar04@gmail.com'},
+  {t:'LinkedIn',org:'linkedin.com/in/mohammed-el-himar',go:'https://www.linkedin.com/in/mohammed-el-himar'},
+  {t:'Credly',org:'credly.com/users/mohammed-el-himar',go:'https://www.credly.com/users/mohammed-el-himar'}
+ ]}
+]};
+
+/* ---------- static renders ---------- */
+document.getElementById('certs').innerHTML=CERTS.map(c=>`<div class="cg"><h4>${c.g}<small>${c.d}</small></h4><ul class="cl2">${c.items.map(i=>`<li><b>${i.t}</b><span>${i.org}, ${i.when}</span>${i.href?`<a href="${i.href}"${ext(i.href)}>View credential</a>`:'<em>Listed on résumé</em>'}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('tk').innerHTML=TOOLS.map(t=>`<div><h4>${t.t}</h4><ul class="tags">${t.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+for(const el of document.querySelectorAll('.dots')){const n=+el.dataset.n,h=+el.dataset.h||0,t=+el.dataset.t||0;el.innerHTML=Array.from({length:n},(_,i)=>`<i class="${i+1===h?'h':i<t?'t':''}"></i>`).join('');el.setAttribute('role','img');el.setAttribute('aria-label',h?`Position ${h} of ${n}`:`${n}`)}
+document.getElementById('outline').innerHTML=D.kids.filter(b=>!['documents'].includes(b.key)).map(b=>`<section class="sx"><h3>${b.t}</h3><div>${b.kids.map(n=>
+ n.certs?`<p class="kv"><b>${n.t}:</b> ${n.certs.map(c=>`${c.t} (${c.org}, ${c.when})`).join('; ')}</p>`:
+ n.items?`<p class="kv"><b>${n.t}:</b> ${n.items.join(', ')}</p>`:
+ n.go?`<p class="kv"><b>${n.t}:</b> <a href="${n.go}"${ext(n.go)}>${n.org}</a></p>`:
+ `<article class="ent"><div class="eh"><h4>${n.t}</h4><span>${n.when||''}</span></div><p class="eo">${[n.org,n.where].filter(Boolean).join(', ')}</p>${n.pts?`<ul>${n.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`:''}</article>`).join('')}</div></section>`).join('');
+
+/* ---------- river lines behind the quote ---------- */
+const river=document.getElementById('river');
+const drawRiver=()=>{const w=river.clientWidth,h=river.clientHeight;if(!w)return;let s='';
+ for(let i=0;i<16;i++){const y0=h*(.18+i*.045),a=10+i*1.4,f=(1.6+i*.07)*Math.PI/w,ph=i*.55;let d=`M0,${y0}`;
+  for(let x=0;x<=w;x+=16){d+=` L${x},${(y0+Math.sin(x*f+ph)*a+Math.sin(x*f*2.3+ph*1.7)*a*.25).toFixed(1)}`}
+  s+=`<path d="${d}" stroke="${i%5===2?'#7a2440':'#2a272d'}" opacity="${i%5===2?.9:.75}"/>`}
+ river.innerHTML=s};
+const rro=new ResizeObserver(drawRiver);rro.observe(river);
+
+/* ---------- map ---------- */
+const map=document.getElementById('map'),world=document.getElementById('world'),svg=document.getElementById('lines');
+const note=document.getElementById('note'),nb=document.getElementById('nb'),nk=document.getElementById('nk');
+const NS='http://www.w3.org/2000/svg';
+const all=[];let uid=0,sel=null,booted=false;
+const walk=(n,d,p)=>{n.id='n'+uid++;n.d=d;n.p=p;n.open=d===0;all.push(n);(n.kids||[]).forEach(k=>walk(k,d+1,n))};
+walk(D,0,null);D.kids[0].open=innerWidth>700;
+const leafOrg=n=>n.org||(n.items?n.items.slice(0,3).join(', ')+(n.items.length>3?', and more':''):n.certs?n.certs.length+' credentials':'');
+for(const n of all){
+ let el;
+ if(n.d===0){el=document.createElement('div');el.className='nd root';el.innerHTML='<span class="nm">Mohammed El Himar</span><span class="sb">Data, AI &amp; digital transformation</span>'}
+ else if(n.d===1){el=document.createElement('button');el.type='button';el.className='nd br';el.innerHTML=`<span class="bt">${n.t}</span><span class="ct">${n.kids.length}</span><span class="tg"></span>`;el.setAttribute('aria-expanded',n.open)}
+ else{el=document.createElement(n.go?'a':'button');if(n.go){el.href=n.go;if(n.go.startsWith('http')){el.target='_blank';el.rel='noopener'}}else el.type='button';el.className='nd lf'+(n.go&&n.go.startsWith('#')?' go':'');
+  const o=leafOrg(n);el.innerHTML=`<span class="lt">${n.t}</span><span class="lo">${o}${n.when?(o?', ':'')+n.when:''}</span>${n.m?`<span class="lm">${n.m}</span>`:''}`}
+ n.el=el;world.appendChild(el);
+ if(n.p){n.path=document.createElementNS(NS,'path');svg.appendChild(n.path)}
+}
+const shown=n=>{for(let p=n.p;p;p=p.p)if(!p.open)return false;return true};
+const vis=n=>n.open?(n.kids||[]):[];
+const X=[0,370,652],G=[0,18,10];
+const shift=(ks,dy)=>{for(const k of ks){k.ty+=dy;shift(vis(k),dy)}};
+const place=(n,y)=>{n.tx=X[n.d];const ks=vis(n);if(!ks.length){n.ty=y;return n.h}
+ let cy=y;for(const k of ks)cy+=place(k,cy)+G[k.d];let tot=cy-G[ks[0].d]-y;
+ if(n.h>tot){shift(ks,(n.h-tot)/2);tot=n.h}n.ty=y+tot/2-n.h/2;return tot};
+const V={x:0,y:0,k:1};
+const setV=()=>{world.style.transform=`translate(${V.x}px,${V.y}px) scale(${V.k})`};
+const onPath=n=>{for(let s=sel;s;s=s.p)if(s===n)return true;return false};
+const draw=()=>{for(const n of all){if(n.el.style.display==='none')continue;
+ n.el.style.transform=`translate(${n.x}px,${n.y}px)`;n.el.style.opacity=n.o;
+ if(n.path){const p=n.p,x1=p.x+p.w,y1=p.y+p.h/2,x2=n.x,y2=n.y+n.h/2,m=x1+Math.max(16,(x2-x1)/2);
+  n.path.setAttribute('d',`M${x1},${y1}H${m}V${y2}H${x2}`);n.path.style.opacity=n.o;n.path.classList.toggle('on',!!sel&&onPath(n))}}};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let raf=0;
+const update=(anchor,done)=>{
+ for(const n of all){n.sh=shown(n);if(n.sh&&n.el.style.display==='none'){n.el.style.display='';const p=n.p;n.x=p.x+p.w-n.el.offsetWidth;n.y=p.y;n.o=0}}
+ for(const n of all)if(n.sh){n.h=n.el.offsetHeight;n.w=n.el.offsetWidth}
+ place(D,0);
+ for(const n of all){if(n.sh){n.to=1}else{let a=n.p;while(!a.sh)a=a.p;n.tx=a.tx;n.ty=a.ty;n.to=0}
+  if(n.d===1)n.el.setAttribute('aria-expanded',n.open)}
+ const v0={...V},v1={...V};
+ if(anchor){v1.y=V.y+(anchor.y-anchor.ty)*V.k;v1.x=V.x+(anchor.x-anchor.tx)*V.k}
+ const s=all.map(n=>({x:n.x,y:n.y,o:n.o}));
+ const fin=()=>{for(const n of all){n.x=n.tx;n.y=n.ty;n.o=n.to;if(!n.sh){n.el.style.display='none';if(n.path)n.path.style.opacity=0}}Object.assign(V,v1);setV();draw();done&&done()};
+ cancelAnimationFrame(raf);
+ if(reduce){fin();return}
+ const t0=performance.now(),dur=340;
+ const step=t=>{let e=Math.min(1,(t-t0)/dur);e=1-(1-e)**3;
+  all.forEach((n,i)=>{if(s[i].x===undefined)return;n.x=s[i].x+(n.tx-s[i].x)*e;n.y=s[i].y+(n.ty-s[i].y)*e;n.o=s[i].o+(n.to-s[i].o)*e});
+  V.x=v0.x+(v1.x-v0.x)*e;V.y=v0.y+(v1.y-v0.y)*e;setV();draw();
+  if(e<1)raf=requestAnimationFrame(step);else fin()};
+ raf=requestAnimationFrame(step)};
+const animV=t=>{cancelAnimationFrame(raf);if(reduce){Object.assign(V,t);setV();return}
+ const v0={...V},t0=performance.now();
+ const step=n=>{let e=Math.min(1,(n-t0)/360);e=1-(1-e)**3;V.x=v0.x+(t.x-v0.x)*e;V.y=v0.y+(t.y-v0.y)*e;V.k=v0.k+(t.k-v0.k)*e;setV();if(e<1)raf=requestAnimationFrame(step)};
+ raf=requestAnimationFrame(step)};
+const fitV=(minK=.3)=>{const vs=all.filter(n=>n.sh);
+ const x0=Math.min(...vs.map(n=>n.tx)),y0=Math.min(...vs.map(n=>n.ty)),x1=Math.max(...vs.map(n=>n.tx+n.w)),y1=Math.max(...vs.map(n=>n.ty+n.h));
+ const MW=map.clientWidth,H=map.clientHeight,W=(!note.hidden&&MW>700)?MW-note.offsetWidth-32:MW,pad=MW<700?20:48;
+ const fk=Math.min(1.05,(W-pad*2)/(x1-x0),(H-pad*2)/(y1-y0)),k=Math.max(minK,fk);
+ return{k,x:Math.max(pad-x0*k,(W-(x1-x0)*k)/2-x0*k),y:fk<minK?pad-y0*k:(H-(y1-y0)*k)/2-y0*k}};
+const allBtn=document.getElementById('all');
+const syncAll=()=>{allBtn.textContent=D.kids.every(b=>b.open)?'Collapse all':'Expand all'};
+allBtn.onclick=()=>{const open=!D.kids.every(b=>b.open);D.kids.forEach(b=>b.open=open);if(!open)closeNote();syncAll();update(null,()=>animV(fitV(open?.62:.3)))};
+document.getElementById('fit').onclick=()=>animV(fitV());
+const zoomAt=(f,cx,cy)=>{const k=Math.min(2.2,Math.max(.25,V.k*f));V.x=cx-(cx-V.x)*k/V.k;V.y=cy-(cy-V.y)*k/V.k;V.k=k;setV()};
+document.getElementById('zi').onclick=()=>zoomAt(1.2,map.clientWidth/2,map.clientHeight/2);
+document.getElementById('zo').onclick=()=>zoomAt(1/1.2,map.clientWidth/2,map.clientHeight/2);
+map.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const r=map.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*.0025),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+const ptr=new Map();let moved=false,start=null,pinch=null;
+map.addEventListener('pointerdown',e=>{if(note.contains(e.target))return;ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;start={x:e.clientX,y:e.clientY,vx:V.x,vy:V.y};
+ if(ptr.size===2){const [a,b]=[...ptr.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),k:V.k}}});
+map.addEventListener('pointermove',e=>{if(!ptr.has(e.pointerId))return;ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(ptr.size===2&&pinch){const [a,b]=[...ptr.values()],r=map.getBoundingClientRect();const d=Math.hypot(a.x-b.x,a.y-b.y);moved=true;zoomAt(pinch.k*d/pinch.d/V.k,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);return}
+ const dx=e.clientX-start.x,dy=e.clientY-start.y;
+ if(!moved&&Math.hypot(dx,dy)>5){moved=true;map.classList.add('drag');try{map.setPointerCapture(e.pointerId)}catch(_){}}
+ if(moved&&!pinch){V.x=start.vx+dx;V.y=start.vy+dy;setV()}});
+const up=e=>{ptr.delete(e.pointerId);if(ptr.size<2)pinch=null;if(ptr.size===1){const p=[...ptr.values()][0];start={x:p.x,y:p.y,vx:V.x,vy:V.y}}if(!ptr.size)map.classList.remove('drag')};
+map.addEventListener('pointerup',up);map.addEventListener('pointercancel',up);
+map.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
+const pageName=p=>document.querySelector(`.page[data-p="${p}"]`)?.dataset.title;
+const noteText=n=>[n.t,[n.org,n.when,n.where].filter(Boolean).join(', '),n.m?n.m+(n.ml?' '+n.ml:''):'',...(n.pts||[]).map(p=>'- '+p),n.items?n.items.join(', '):'',...(n.certs||[]).map(c=>`- ${c.t} (${c.org}, ${c.when})${c.href?' '+c.href:''}`),n.tags?'Tags: '+n.tags.join(', '):''].filter(Boolean).join('\n');
+const openNote=n=>{
+ if(sel)sel.el.classList.remove('sel');sel=n;n.el.classList.add('sel');
+ nk.textContent=n.p.t;const pg=n.p.page;
+ nb.innerHTML=`<h3>${n.t}</h3>${(n.org||n.when)?`<p class="org">${[n.org,n.when,n.where].filter(Boolean).join(', ')}</p>`:''}
+  ${n.m?`<p class="fig">${n.m}</p>${n.ml?`<p class="figl">${n.ml}</p>`:''}`:''}
+  ${n.pts?`<ul>${n.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`:''}
+  ${n.items?`<ul class="tags" style="margin-top:6px">${n.items.map(p=>`<li>${p}</li>`).join('')}</ul>`:''}
+  ${n.certs?`<ul class="cl">${n.certs.map(c=>`<li>${c.href?`<a href="${c.href}"${ext(c.href)}>${c.t}</a>`:c.t}<small>${c.org}, ${c.when}</small></li>`).join('')}</ul>`:''}
+  ${n.tags?`<ul class="tags" style="margin-top:20px">${n.tags.map(p=>`<li>${p}</li>`).join('')}</ul>`:''}
+  ${pg?`<a class="more" href="#${pg}">Open the ${pageName(pg)} page</a>`:''}`;
+ note.hidden=false;nb.scrollTop=0;draw();
+ const W=map.clientWidth,wide=W>700,right=V.x+(n.x+n.w)*V.k,lim=W-(wide?note.offsetWidth+40:16);
+ const sy=V.y+(n.y+n.h/2)*V.k,ylim=wide?map.clientHeight:map.clientHeight-note.offsetHeight;
+ const t={...V};if(right>lim)t.x=V.x-(right-lim);if(sy>ylim-30||sy<30)t.y=V.y+(ylim/2-sy);if(t.x!==V.x||t.y!==V.y)animV(t)};
+const closeNote=()=>{note.hidden=true;if(sel)sel.el.classList.remove('sel');sel=null;draw()};
+document.getElementById('close').onclick=closeNote;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!note.hidden)closeNote()});
+const copyBtn=(btn,get,label)=>{btn.onclick=async()=>{try{await navigator.clipboard.writeText(get());btn.textContent='Copied'}catch(_){btn.textContent='Copy blocked'}setTimeout(()=>btn.textContent=label,1600)}};
+copyBtn(document.getElementById('copy'),()=>sel?noteText(sel):'','Copy text');
+copyBtn(document.getElementById('lcopy'),()=>document.getElementById('letterText').innerText.replace(/\n{3,}/g,'\n\n'),'Copy letter');
+for(const n of all){
+ if(n.d===1)n.el.addEventListener('click',()=>{n.open=!n.open;if(!n.open&&sel&&sel.p===n)closeNote();syncAll();update(n)});
+ else if(n.d===2&&!n.go)n.el.addEventListener('click',()=>{if(sel===n)closeNote();else openNote(n)});
+}
+const boot=()=>{if(booted||!map.clientWidth)return;booted=true;
+ for(const n of all){n.sh=shown(n);if(!n.sh)n.el.style.display='none'}
+ for(const n of all)if(n.sh){n.h=n.el.offsetHeight;n.w=n.el.offsetWidth}
+ place(D,0);for(const n of all){n.x=n.tx;n.y=n.ty;n.o=n.to=1}
+ Object.assign(V,fitV());setV();draw();syncAll()};
+const fontsReady=document.fonts?document.fonts.ready:Promise.resolve();
+let rt;const mro=new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(()=>{if(!map.clientWidth)return;if(!booted)fontsReady.then(boot);else{Object.assign(V,fitV());setV()}},150)});mro.observe(map);
+
+/* ---------- pages ---------- */
+const pages=[...document.querySelectorAll('.page')],order=pages.map(p=>p.dataset.p);
+for(const p of pages){const pn=p.querySelector('.pn');if(!pn)continue;const i=order.indexOf(p.dataset.p),pv=pages[i-1],nx=pages[i+1];
+ pn.innerHTML=(pv?`<a href="#${pv.dataset.p}"><small>Previous</small><span>${pv.dataset.title}</span></a>`:'')+(nx?`<a class="nx" href="#${nx.dataset.p}"><small>Next</small><span>${nx.dataset.title}</span></a>`:'')}
+const tabs=[...document.querySelectorAll('#tabs a')];
+const route=()=>{let h=location.hash.slice(1);if(!order.includes(h))h='overview';
+ for(const p of pages)p.hidden=p.dataset.p!==h;
+ for(const a of tabs){const on=a.getAttribute('href')==='#'+h;a.toggleAttribute('aria-current',on);if(on){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}}
+ document.title=h==='overview'?'Mohammed El Himar':`${pageName(h)}, Mohammed El Himar`;
+ window.scrollTo(0,0);if(h==='overview')fontsReady.then(()=>{boot();drawRiver()})};
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
