@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohammed El Himar</title>
-<meta name="claude:search" content="A personal profile site for a data, AI and digital transformation candidate, organised as separate pages: an overview with a quotation and an interactive issue-tree map, a point of view on consulting and transformation, case studies with before-and-after visuals, leadership, credentials with verification links, interests, a cover letter and the full résumé. Black and white with deep burgundy and violet accents and serif headings. Also called a hyperdoc, interactive CV or consulting portfolio.">
+<meta name="claude:search" content="A personal profile site, or hyperdoc, for a data, AI and digital transformation candidate. Separate pages hold a quotation and video tour on the home page, an interactive issue-tree map, the target job ad with a requirement-by-requirement match, a point of view on consulting, case studies with before-and-after visuals, a project portfolio with a working buy-now-pay-later demo, leadership, credentials with verification links, interests, three videos, a cover letter and the résumé PDF. Black and white with burgundy and violet accents, serif headings.">
 <meta name="description" content="Mohammed El Himar: data, AI and digital transformation. Interactive profile, case studies, cover letter and résumé.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -31,17 +31,17 @@ h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;ma
 .nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ink)}
 .nav .wrap{display:flex;align-items:center;gap:28px;min-height:60px}
 .brand{font:500 20px/1 var(--serif);text-decoration:none;white-space:nowrap}
-.tabs{display:flex;gap:4px;font-size:15px;margin-left:auto;white-space:nowrap;scrollbar-width:none}
-.tabs a{text-decoration:none;padding:18px 10px 16px;border-bottom:2px solid transparent;color:var(--mute)}
+.tabs{display:flex;gap:0;font-size:14.5px;margin-left:auto;white-space:nowrap;scrollbar-width:none}
+.tabs a{text-decoration:none;padding:18px 8px 16px;border-bottom:2px solid transparent;color:var(--mute)}
 .tabs a:hover{color:var(--ink)}
 .tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--wine)}
-@media(max-width:980px){.nav .wrap{flex-wrap:wrap;gap:0;padding-top:12px}.brand{width:100%}.tabs{margin-left:-10px;width:calc(100% + 10px)}.tabs a{padding:12px 10px}}
+@media(max-width:1180px){.nav .wrap{flex-wrap:wrap;gap:0;padding-top:12px}.brand{width:100%}.tabs{margin-left:-10px;width:calc(100% + 10px)}.tabs a{padding:12px 10px}}
 </style>
 <nav class="nav" aria-label="Pages">
   <div class="wrap">
     <a class="brand" href="#overview">Mohammed El Himar</a>
     <div class="tabs scroll" id="tabs">
-      <a href="#overview">Overview</a><a href="#perspective">Perspective</a><a href="#work">Work</a><a href="#leadership">Leadership</a><a href="#credentials">Credentials</a><a href="#beyond">Beyond work</a><a href="#letter">Cover letter</a><a href="#resume">Résumé</a>
+      <a href="#overview">Overview</a><a href="#job">Job ad</a><a href="#perspective">Perspective</a><a href="#work">Work</a><a href="#portfolio">Portfolio</a><a href="#leadership">Leadership</a><a href="#credentials">Credentials</a><a href="#beyond">Beyond work</a><a href="#videos">Videos</a><a href="#letter">Cover letter</a><a href="#resume">Résumé</a>
     </div>
   </div>
 </nav>
@@ -95,6 +95,40 @@ h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;ma
         <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohammed-el-himar" target="_blank" rel="noopener">mohammed-el-himar</a></li>
         <li><span>Credly</span><a href="https://www.credly.com/users/mohammed-el-himar" target="_blank" rel="noopener">mohammed-el-himar</a></li>
       </ul>
+    </div>
+  </div>
+
+  <style>
+  .vid{position:relative;aspect-ratio:16/9;background:#000;color:#fff;overflow:hidden}
+  .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .vp{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(18px,3vw,30px);background:radial-gradient(110% 90% at 88% 8%,#2c0b16 0,#000 62%)}
+  .vp .pl{position:absolute;top:44%;left:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border:1px solid rgba(255,255,255,.55);border-radius:50%}
+  .vp .pl::after{content:"";position:absolute;left:31px;top:25px;border-left:19px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent}
+  .vp b{font:400 clamp(20px,2.4vw,28px)/1.15 var(--serif)}
+  .vp span{font-size:14px;color:#cfcbd3;margin-top:6px}
+  .tour{padding:0 0 clamp(40px,6vw,64px)}
+  .tour .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(28px,4vw,56px);align-items:center}
+  .tour h2{font:500 clamp(26px,3vw,34px)/1.15 var(--serif);margin:0 0 10px}
+  .tour p{margin:0 0 18px;color:var(--mute)}
+  .stops{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+  .stops li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
+  .stops a{text-decoration:none}.stops a:hover{text-decoration:underline}.stops span{color:var(--mute);font-size:14px}
+  @media(max-width:860px){.tour .wrap{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <div class="tour">
+    <div class="wrap">
+      <div class="vid" data-video="tour"></div>
+      <div>
+        <h2>Start here: a one-minute tour</h2>
+        <p>A short walk through every page of this hyperdoc, so you know where to find what.</p>
+        <ol class="stops">
+          <li><a href="#job">The internship I’m targeting</a><span>Job ad</span></li>
+          <li><a href="#work">Four case studies, with numbers</a><span>Work</span></li>
+          <li><a href="#portfolio">Projects, and a demo you can try</a><span>Portfolio</span></li>
+          <li><a href="#videos">Video résumé and pitch</a><span>Videos</span></li>
+          <li><a href="#resume">Cover letter and résumé</a><span>Documents</span></li>
+        </ol>
+      </div>
     </div>
   </div>
 
@@ -169,6 +203,73 @@ h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;ma
       <div class="nb" id="nb"></div>
     </aside>
   </div>
+</section>
+
+<!-- ============ JOB AD ============ -->
+<section class="page" data-p="job" data-title="Job ad" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">The internship I’m targeting, and the evidence behind each requirement</h2>
+    <p class="sf">Roland Berger’s Casablanca office takes end-of-studies interns who work as junior consultants on live client projects. It is the role my profile points toward: client interviews, diagnostics and benchmarks are things I have already done, in telecom, healthcare and industry.</p>
+  </div></div>
+  <style>
+  .ja{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(32px,5vw,64px);align-items:start}
+  .ad{border:1px solid var(--ink);background:var(--bg)}
+  .ad header{background:#000;color:#fff;padding:22px 24px}
+  .ad header small{display:block;color:#cfcbd3;font-size:14px}
+  .ad header b{display:block;font:500 clamp(24px,2.6vw,30px)/1.15 var(--serif);margin:4px 0 0}
+  .ad .kv2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--rule)}
+  .ad .kv2 div{padding:12px 24px;border-top:1px solid var(--rule)}
+  .ad .kv2 div:nth-child(odd){border-right:1px solid var(--rule)}
+  .ad .kv2 span{display:block;color:var(--mute);font-size:13.5px}
+  .ad .bd{padding:4px 24px 22px}
+  .ad h4{font:500 19px/1.3 var(--serif);margin:20px 0 8px}
+  .ad ul{margin:0;padding-left:1.1em;display:grid;gap:6px;font-size:15.5px}.ad li::marker{color:var(--wine)}
+  .ad .src{margin:20px 0 0;font-size:14px;color:var(--mute)}
+  .mt h3{font:500 clamp(24px,2.6vw,30px)/1.2 var(--serif);margin:0 0 6px}
+  .mt .sub{margin:0 0 20px;color:var(--mute)}
+  .mr{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+  .mr li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--rule)}
+  .mr li::before{content:"";grid-row:1/3;width:14px;height:14px;margin-top:5px;background:var(--wine)}
+  .mr b{font:500 18px/1.35 var(--serif)}
+  .mr p{margin:0;font-size:15.5px}
+  .mr a{font-size:14px;font-weight:500;margin-left:6px;white-space:nowrap}
+  @media(max-width:900px){.ja{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:480px){.ad .kv2{grid-template-columns:minmax(0,1fr)}.ad .kv2 div:nth-child(odd){border-right:0}}
+  </style>
+  <div class="sec"><div class="wrap ja">
+    <article class="ad">
+      <header><small>Roland Berger, Casablanca office</small><b>Stagiaire: intern acting as a junior consultant</b></header>
+      <div class="kv2">
+        <div><span>Location</span>Casablanca, Morocco</div>
+        <div><span>Duration</span>4 to 6 months</div>
+        <div><span>Type</span>End-of-studies or gap-year internship</div>
+        <div><span>Field</span>Strategy consulting, all sectors</div>
+      </div>
+      <div class="bd">
+        <h4>What the role involves</h4>
+        <ul>
+          <li>Joining a project team as a junior consultant, reporting to a senior consultant or project manager</li>
+          <li>Working on projects across many sectors and kinds of business problem</li>
+          <li>Interviewing clients and running strategic and operational diagnostics</li>
+          <li>Market studies, benchmarks, portfolio analyses, and working directly with the client</li>
+        </ul>
+        <h4>Who they are looking for</h4>
+        <ul>
+          <li>A student or graduate of a leading business or engineering school</li>
+          <li>Strong analysis and synthesis, combining pragmatism and creativity</li>
+          <li>Humility, sociability and adaptability</li>
+          <li>French and English, both required</li>
+        </ul>
+        <p class="src">Summarised in English from the original French posting (ref. 1104S), checked on 23 December 2026. <a href="https://www.rolandberger.com/en/join/all-jobs/stagiaire-ref1104s" target="_blank" rel="noopener">Read the original posting</a></p>
+      </div>
+    </article>
+    <div class="mt">
+      <h3>How my profile matches</h3>
+      <p class="sub">Each requirement from the posting, with the piece of my experience that answers it.</p>
+      <ul class="mr" id="match"></ul>
+    </div>
+  </div></div>
+  <div class="pn wrap"></div>
 </section>
 
 <!-- ============ PERSPECTIVE ============ -->
@@ -355,6 +456,109 @@ h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;ma
   <div class="pn wrap"></div>
 </section>
 
+<!-- ============ PORTFOLIO ============ -->
+<section class="page" data-p="portfolio" data-title="Portfolio" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">Six things I’ve built, and one you can try right here</h2>
+    <p class="sf">From a hackathon fintech product to a production-style data pipeline. The first one is a working demo of the buy-now-pay-later product my team took to the final of the Africa Fintech Hackathon.</p>
+  </div></div>
+  <style>
+  .feat .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px clamp(32px,5vw,72px);align-items:start}
+  .feat .meta{margin:0 0 8px;color:var(--mute);font-size:15px}
+  .feat h3{font:500 clamp(28px,3.2vw,38px)/1.12 var(--serif);margin:0 0 16px}
+  .feat p{margin:0 0 14px;max-width:38em}
+  .feat h4{font:500 20px/1.3 var(--serif);margin:26px 0 12px}
+  .mflow{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+  .mflow li{display:grid;grid-template-columns:auto auto auto minmax(0,1fr);gap:4px 10px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--rule)}
+  .mflow b{font-weight:600}.mflow i{font-style:normal;color:var(--wine)}.mflow span{color:var(--mute);font-size:15px}
+  @media(max-width:560px){.mflow li{grid-template-columns:auto auto auto}.mflow span{grid-column:1/-1}}
+  .rev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .rev div{border:1px solid var(--rule);padding:14px}
+  .rev b{display:block;font:500 18px/1.25 var(--serif);margin-bottom:4px}.rev span{font-size:14.5px;color:var(--mute)}
+  @media(max-width:560px){.rev{grid-template-columns:minmax(0,1fr)}}
+  .phone{max-width:380px;margin:0 auto;border:1px solid var(--ink);border-radius:28px;padding:14px;background:var(--soft)}
+  .scr{background:var(--bg);border-radius:18px;border:1px solid var(--rule);overflow:hidden}
+  .scr header{background:#000;color:#fff;padding:16px 18px}
+  .scr header b{display:block;font:500 21px/1.2 var(--serif)}.scr header span{font-size:13.5px;color:#cfcbd3}
+  .scr .in{padding:14px 16px 16px}
+  .plans{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink);margin-bottom:12px}
+  .plans button{min-height:44px;border:0;background:var(--bg);cursor:pointer;font-size:14.5px;font-weight:500}
+  .plans button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+  .plans small{display:block;font-weight:400;font-size:12.5px;opacity:.8}
+  .items{list-style:none;margin:0;padding:0}
+  .items li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+  .items small{color:var(--mute);font-size:13px}
+  .qty{display:flex;align-items:center;gap:2px;grid-row:1/3;grid-column:2}
+  .qty button{width:36px;height:36px;border:1px solid var(--rule);background:var(--bg);cursor:pointer;font-size:17px}
+  .qty button:hover{border-color:var(--ink)}
+  .qty output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+  .term{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0;font-size:14.5px}
+  .term select{font:inherit;font-size:16px;min-height:40px;padding:0 8px;border:1px solid var(--ink);background:var(--bg);color:var(--ink)}
+  .lim{margin:4px 0 12px}.lim div{display:flex;justify-content:space-between;font-size:14px}.lim span{color:var(--mute)}
+  .lim i{display:block;height:8px;background:var(--dot);margin-top:6px;position:relative}
+  .lim em{position:absolute;inset:0 auto 0 0;background:var(--ink)}.lim.over em{background:var(--wine)}
+  .sum{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;font-size:14.5px;padding:10px 0;border-top:1px solid var(--ink)}
+  .sum dt{color:var(--mute)}.sum dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+  .sum .z{color:var(--wine);font-weight:600}
+  .cta{width:100%;min-height:48px;margin-top:12px;border:0;background:var(--wine);color:#fff;font-weight:600;font-size:15.5px;cursor:pointer}
+  .cta:disabled{opacity:.45;cursor:not-allowed}
+  .msg{margin:10px 0 0;font-size:14px;min-height:1.5em}
+  .demo-cap{text-align:center;font-size:13.5px;color:var(--mute);margin:12px 0 0}
+  @media(max-width:900px){.feat .wrap{grid-template-columns:minmax(0,1fr)}}
+  .pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+  .pc{border:1px solid var(--rule);display:flex;flex-direction:column;background:var(--bg)}
+  .pc svg{display:block;width:100%;height:auto;background:var(--soft);border-bottom:1px solid var(--rule)}
+  .pc svg *{vector-effect:non-scaling-stroke}
+  .pc .bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .pc small{color:var(--mute);font-size:14px}
+  .pc h4{font:500 21px/1.25 var(--serif);margin:0}
+  .pc p{margin:0;font-size:15px}
+  .pc .tags{margin-top:4px}
+  .pc a{margin-top:auto;padding-top:8px;font-weight:500;font-size:14.5px;align-self:flex-start}
+  </style>
+  <div class="sec feat"><div class="wrap">
+    <div>
+      <p class="meta">Finalist, Africa Fintech Hackathon, Rabat Business School – UIR. Mar 2026</p>
+      <h3>Halal buy-now-pay-later for small merchants and nano stores</h3>
+      <p>Neighbourhood shops often can’t restock until they’ve sold what’s on the shelf, so a stock-out turns into lost sales. Our product lets small merchants and nano stores order inventory from their suppliers today and pay for it later, with no interest, so it stays halal-compliant.</p>
+      <p>We reached the final, top 10 of 36 teams, and placed 6th overall.</p>
+      <h4>How the money moves</h4>
+      <ol class="mflow">
+        <li><b>Supplier</b><i>→</i><b>Merchant</b><span>delivers the goods now</span></li>
+        <li><b>Platform</b><i>→</i><b>Supplier</b><span>pays for the order, minus our commission</span></li>
+        <li><b>Merchant</b><i>→</i><b>Platform</b><span>repays later, the order price only, no interest</span></li>
+      </ol>
+      <h4>Business model</h4>
+      <div class="rev">
+        <div><b>Supplier commission</b><span>Merchants pay no interest. Revenue comes from suppliers.</span></div>
+        <div><b>Free to start</b><span>A freemium tier gets merchants using it with no risk.</span></div>
+        <div><b>Subscription</b><span>Paid plan with more benefits and a points system.</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="phone"><div class="scr">
+        <header><b>Stock up now, pay later</b><span>Hanout Al Baraka, sample store</span></header>
+        <div class="in">
+          <div class="plans" role="group" aria-label="Plan"><button type="button" id="pl-free" data-plan="free">Free<small>Limit 2,000 MAD</small></button><button type="button" id="pl-plus" data-plan="plus">Subscription<small>Limit 8,000 MAD, 2× points</small></button></div>
+          <ul class="items" id="items"></ul>
+          <label class="term" for="term">Pay back over <select id="term"></select></label>
+          <div class="lim" id="lim"><div><span>Credit used</span><b id="limt"></b></div><i><em id="limbar"></em></i></div>
+          <dl class="sum" id="sum"></dl>
+          <button class="cta" type="button" id="order">Order now, pay later</button>
+          <p class="msg" id="msg" aria-live="polite"></p>
+        </div>
+      </div></div>
+      <p class="demo-cap">Illustrative demo: sample store, products, prices, limits and plan terms.</p>
+    </div>
+  </div></div>
+  <div class="sec"><div class="wrap">
+    <h3>Five more projects</h3>
+    <p class="sub">Each card links to the full case, with the question, the approach and the result.</p>
+    <div class="pg" id="pg"></div>
+  </div></div>
+  <div class="pn wrap"></div>
+</section>
+
 <!-- ============ LEADERSHIP ============ -->
 <section class="page" data-p="leadership" data-title="Leadership" hidden>
   <div class="ph"><div class="wrap">
@@ -511,6 +715,61 @@ h2.t{font:500 clamp(34px,4.6vw,52px)/1.05 var(--serif);letter-spacing:-.015em;ma
   <div class="pn wrap"></div>
 </section>
 
+<!-- ============ VIDEOS ============ -->
+<section class="page" data-p="videos" data-title="Videos" hidden>
+  <div class="ph"><div class="wrap">
+    <h2 class="t">Three short videos: who I am, a product I pitched, and how to read this site</h2>
+    <p class="sf">A one-minute video résumé, a 90-second pitch of our buy-now-pay-later product, and a one-minute tour of this hyperdoc. Each has its transcript underneath.</p>
+  </div></div>
+  <style>
+  .vr{padding:clamp(36px,5vw,60px) 0;border-bottom:1px solid var(--rule)}
+  .vr .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px clamp(28px,4vw,56px);align-items:start}
+  .vr .meta{margin:0 0 8px;color:var(--mute);font-size:15px}
+  .vr h3{font:500 clamp(24px,2.8vw,32px)/1.15 var(--serif);margin:0 0 14px}
+  .beats{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--ink)}
+  .beats li{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+  .beats span{color:var(--mute);font-variant-numeric:tabular-nums}
+  .vr summary{cursor:pointer;font-weight:500;padding:8px 0}
+  .tr p{font:400 17px/1.6 var(--serif);margin:10px 0 0}
+  @media(max-width:860px){.vr .wrap{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <article class="vr"><div class="wrap">
+    <div class="vid" data-video="resume"></div>
+    <div>
+      <p class="meta">Video résumé, 1 minute</p>
+      <h3>Who I am, what I’m looking for, and what I bring</h3>
+      <ul class="beats"><li><span>0:00</span>Hello, and who I am</li><li><span>0:12</span>The position I’m looking for</li><li><span>0:18</span>One example: Atos</li><li><span>0:32</span>Three hard skills</li><li><span>0:42</span>Three soft skills</li><li><span>0:54</span>Closing</li></ul>
+      <details><summary>Read the transcript</summary><div class="tr">
+        <p>Hello, I’m Mohammed El Himar. I’m a final-year engineering student in Big Data and Cloud Computing at ENSET Mohammedia, ranked third in my class.</p>
+        <p>I’m looking for an end-of-studies internship in consulting, focused on data, AI and digital transformation.</p>
+        <p>Last summer at Atos, a telecom operator couldn’t trust its customer data. I turned the marketing team’s needs into rules across 18 CRM fields, combined them with GenAI, and fine-tuned a model that raised exact-record accuracy from 36 to about 60 percent.</p>
+        <p>Three hard skills I bring: turning business needs into data and AI solutions, building data pipelines end to end, and mapping messy processes into clear specifications.</p>
+        <p>Three soft skills: I structure unclear problems, I lead under pressure, my team of five finished fourth of 93 at Capgemini’s GenAI hackathon, and I explain things clearly: I’ve taught more than 300 students.</p>
+        <p>I don’t just analyse problems. I help organisations act on them. I’d love to talk.</p>
+      </div></details>
+    </div>
+  </div></article>
+  <article class="vr"><div class="wrap">
+    <div class="vid" data-video="pitch"></div>
+    <div>
+      <p class="meta">Pitch, 1 minute 30 seconds</p>
+      <h3>Halal buy-now-pay-later for small merchants</h3>
+      <ul class="beats"><li><span>0:00</span>Problem: shops that can’t restock</li><li><span>0:20</span>Solution in one sentence</li><li><span>0:30</span>Benefit for merchants and suppliers</li><li><span>0:50</span>Business model</li><li><span>1:05</span>Proof: hackathon final</li><li><span>1:12</span>Risk and how we handle it</li><li><span>1:22</span>The ask</li></ul>
+      <details><summary>Read the transcript</summary><div class="tr" id="pitchtr"></div></details>
+    </div>
+  </div></article>
+  <article class="vr"><div class="wrap">
+    <div class="vid" data-video="tour"></div>
+    <div>
+      <p class="meta">Hyperdoc tour, 1 minute</p>
+      <h3>How to read this site</h3>
+      <ul class="beats"><li><span>0:00</span>Hello, and what a hyperdoc is</li><li><span>0:10</span>The profile map</li><li><span>0:20</span>Job ad and the match</li><li><span>0:30</span>Perspective, Work and Portfolio</li><li><span>0:45</span>Videos, letter and résumé</li><li><span>0:55</span>How to reach me</li></ul>
+      <details><summary>Read the transcript</summary><div class="tr" id="tourtr"></div></details>
+    </div>
+  </div></article>
+  <div class="pn wrap"></div>
+</section>
+
 <!-- ============ LETTER ============ -->
 <section class="page" data-p="letter" data-title="Cover letter" hidden>
   <style>
@@ -635,6 +894,86 @@ const TOOLS=[
 ];
 const ext=h=>h.startsWith('http')?' target="_blank" rel="noopener"':'';
 
+/* ---------- videos: paste a YouTube link or ID to embed ---------- */
+const VIDEOS={
+ tour:{url:'',title:'A one-minute tour of this hyperdoc',len:'1 min'},
+ resume:{url:'',title:'Video résumé',len:'1 min'},
+ pitch:{url:'',title:'Pitch: halal buy-now-pay-later for small merchants',len:'1 min 30'}
+};
+const ytId=u=>{if(!u)return'';const m=String(u).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);return m?m[1]:/^[\w-]{11}$/.test(u)?u:''};
+for(const el of document.querySelectorAll('[data-video]')){const v=VIDEOS[el.dataset.video];if(!v)continue;const id=ytId(v.url);
+ if(id){const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${id}?rel=0`;f.title=v.title;f.loading='lazy';f.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen';f.allowFullscreen=true;el.appendChild(f)}
+ else{const d=document.createElement('div');d.className='vp';d.innerHTML='<i class="pl" aria-hidden="true"></i><b></b><span></span>';d.querySelector('b').textContent=v.title;d.querySelector('span').textContent=v.len+'. Video coming soon.';el.appendChild(d)}}
+
+const PITCH=['A lot of neighbourhood shops have the same problem: they can’t restock until they’ve sold what’s already on the shelf. Small merchants and nano stores run on thin cash, so when an item runs out, it stays out, and the customer goes elsewhere. Many of these merchants also won’t take a conventional loan, because interest goes against their values.',
+ 'So we built a halal buy-now-pay-later solution for small merchants. They order inventory from their suppliers today, and pay for it later, once the goods have sold, with no interest at all.',
+ 'For the merchant, that means fuller shelves and more sales, without a debt that grows. For suppliers, it means bigger and more regular orders from stores that used to buy small and late.',
+ 'Our model keeps everyone aligned. Merchants never pay interest: we take a commission from suppliers on the sales we unlock. Merchants start free, and a subscription unlocks more benefits, plus a points system that rewards repaying on time.',
+ 'We built this at the Africa Fintech Hackathon at Rabat Business School, and the jury put us in the final: top 10 of 36 teams, sixth overall.',
+ 'The obvious risk is repayment. So credit limits start small, and they grow only as a merchant builds a record of repaying on time.',
+ 'Our ask: we’re looking for one supplier willing to pilot this with its network of stores. Give us your retailers, and we’ll give you the orders.'];
+const TOURTR=['Hi, I’m Mohammed El Himar, and this is my hyperdoc: my whole profile, organised the way a consultant organises a problem.',
+ 'The home page opens with the profile map. It works like an issue tree: open a branch, click any item, and the details appear on the side.',
+ 'The Job ad page shows the Roland Berger internship I’m targeting, and for each requirement, the experience that answers it.',
+ 'Perspective is how I think about transformation. Work tells four projects as the question, what I did and what changed. And Portfolio has six projects, including a working demo of our buy-now-pay-later product.',
+ 'Under Videos you’ll find my video résumé and my pitch, and my cover letter and résumé are one click away, the résumé as a PDF.',
+ 'Take a look around. My contact details are at the bottom of every page, and I’d be glad to hear from you.'];
+const paras=(id,a)=>{const el=document.getElementById(id);for(const t of a){const p=document.createElement('p');p.textContent=t;el.appendChild(p)}};
+paras('pitchtr',PITCH);paras('tourtr',TOURTR);
+
+/* ---------- job ad match ---------- */
+const MATCH=[
+ {r:'Engineering school, end-of-studies internship of 4 to 6 months',e:'Final-year State Engineering Degree at ENSET Mohammedia, ranked 3rd of 40, available for my end-of-studies internship in 2027.',go:'credentials'},
+ {r:'Client interviews',e:'At SOMASTEEL I interviewed stakeholders in procurement, finance and operations to map the purchasing process end to end.',go:'work'},
+ {r:'Strategic and operational diagnostics',e:'Diagnosed where approvals got stuck at SOMASTEEL and redesigned the circuit, cutting manual hand-offs from 9 to 5. At Atos, diagnosed which CRM fields marketing could not trust.',go:'work'},
+ {r:'Market studies and benchmarking',e:'Benchmarked 13 competing digital health solutions at Exceev Consulting to find the market gap, and 3 LLMs on quality and latency at Atos.',go:'work'},
+ {r:'Analysis and synthesis',e:'McKinsey.org Forward Program and BCG’s Introduction to Strategy Consulting simulation, on top of turning unclear needs into rules, data models and specifications.',go:'credentials'},
+ {r:'Pragmatism and creativity',e:'4th of 93 teams and the Special Jury Prize at Capgemini’s GenAI hackathon; finalist at the Africa Fintech Hackathon with a halal BNPL product.',go:'portfolio'},
+ {r:'Humility, sociability and adaptability',e:'Projects in telecom, healthcare, industry, insurance and fintech; remote work with a Paris team; 10+ workshops for 300+ students.',go:'leadership'},
+ {r:'French and English',e:'Fluent in both, English certified C2 (EF SET 73/100), and Arabic as my native language.',go:'beyond'}];
+document.getElementById('match').innerHTML=MATCH.map(m=>`<li><b>${m.r}</b><p>${m.e}<a href="#${m.go}">See it</a></p></li>`).join('');
+
+/* ---------- portfolio cards ---------- */
+const TH={
+ voice:()=>{let s='';for(let i=0;i<34;i++){const h=10+Math.abs(Math.sin(i*.55)*Math.cos(i*.21))*70;s+=`<rect x="${42+i*7}" y="${90-h/2}" width="3.5" height="${h}" fill="${i>13&&i<20?'var(--wine)':'var(--ink)'}"/>`}return s},
+ crm:()=>{let s='';for(let r=0;r<5;r++)for(let c=0;c<9;c++){const w=(r*9+c)%7===3;s+=`<rect x="${48+c*26}" y="${30+r*25}" width="20" height="17" fill="${w?'var(--wine)':'none'}" stroke="${w?'var(--wine)':'var(--ink)'}"/>`}return s},
+ cdc:()=>`<path d="M30 90H86" stroke="var(--ink)"/><path d="M80 84l7 6-7 6" fill="none" stroke="var(--ink)"/><circle cx="22" cy="90" r="8" fill="none" stroke="var(--ink)"/>${['#c8a27a','#b9b9c0','#d8b64a'].map((c,i)=>`<rect x="${98+i*64}" y="50" width="56" height="80" fill="${c}" opacity=".85"/>`).join('')}<path d="M280 90H296" stroke="var(--wine)"/><circle cx="302" cy="90" r="6" fill="var(--wine)"/>`,
+ fhir:()=>{const pts=[[160,90],[90,50],[230,50],[70,125],[250,125],[160,155],[160,25]];let s='';for(let i=1;i<pts.length;i++)s+=`<path d="M160 90L${pts[i][0]} ${pts[i][1]}" stroke="var(--ink)"/>`;pts.forEach((p,i)=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="${i?9:16}" fill="${i?'var(--bg)':'var(--wine)'}" stroke="${i?'var(--ink)':'var(--wine)'}"/>`);return s},
+ proc:()=>{let s='';for(let i=0;i<9;i++)s+=`<rect x="${34+i*29}" y="48" width="22" height="22" fill="none" stroke="var(--ink)"/>`;for(let i=0;i<5;i++)s+=`<rect x="${34+i*29}" y="108" width="22" height="22" fill="var(--wine)"/>`;return s}};
+const CARDS=[
+ {k:'voice',t:'AI voice agent for insurance claims',m:'Capgemini GenAI & Agentic AI Hackathon, Feb 2026',o:'A voice agent that files insurance claims and tracks them. 4th of 93 teams and the Special Jury Prize.',tags:['Agentic AI','Voice agent','Team lead of 5'],go:'leadership'},
+ {k:'crm',t:'CRM data-quality engine',m:'Atos IT Services, 2026',o:'Business rules, reference data and a fine-tuned LLM: 80% field-level accuracy and 100% schema-compliant outputs.',tags:['GenAI','LLM fine-tuning','Data quality'],go:'work'},
+ {k:'cdc',t:'Real-time financial data pipeline',m:'Data engineering project, 2026',o:'Every database change streamed into a Bronze, Silver and Gold lakehouse, then into KPI dashboards.',tags:['Debezium','Kafka','Spark','Iceberg','Trino','Superset'],go:'work'},
+ {k:'fhir',t:'Interoperable health record prototype',m:'Exceev Consulting, 2025',o:'An 8-table data model behind a FHIR REST API, plus classifiers at about 78% F1.',tags:['HL7/FHIR','REST API','Machine learning'],go:'work'},
+ {k:'proc',t:'Procurement approval platform',m:'Client: SOMASTEEL, 2025',o:'Role-based approval routing that cut manual hand-offs from 9 to 5, with every approval traceable.',tags:['Process redesign','UML','Functional specs'],go:'work'}];
+document.getElementById('pg').innerHTML=CARDS.map(c=>`<article class="pc"><svg viewBox="0 0 320 180" aria-hidden="true">${TH[c.k]()}</svg><div class="bd"><small>${c.m}</small><h4>${c.t}</h4><p>${c.o}</p><ul class="tags">${c.tags.map(t=>`<li>${t}</li>`).join('')}</ul><a href="#${c.go}">Read the case</a></div></article>`).join('');
+
+/* ---------- BNPL demo ---------- */
+const PRODUCTS=[{n:'Sugar, 2 kg',p:24},{n:'Black tea, 500 g',p:38},{n:'Sunflower oil, 5 L',p:95},{n:'Flour, 25 kg',p:190},{n:'Tomato paste, case of 24',p:110}];
+const PLANS={free:{limit:2000,terms:[15,30],mult:1},plus:{limit:8000,terms:[15,30,60],mult:2}};
+const B={plan:'free',q:[10,4,6,2,1],term:30};
+const mad=n=>Math.round(n).toLocaleString('en-GB')+' MAD';
+const day=d=>{const t=new Date();t.setDate(t.getDate()+d);return t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})};
+const $b=i=>document.getElementById(i);
+const snap=()=>{try{window.claude?.hot?.snapshot(()=>({...B,q:[...B.q]}))}catch(_){}};
+const renderB=()=>{const P=PLANS[B.plan];if(!P.terms.includes(B.term))B.term=P.terms[P.terms.length-1];
+ $b('pl-free').setAttribute('aria-pressed',B.plan==='free');$b('pl-plus').setAttribute('aria-pressed',B.plan==='plus');
+ $b('items').innerHTML=PRODUCTS.map((p,i)=>`<li><span>${p.n}</span><small>${mad(p.p)} each</small><span class="qty"><button type="button" data-i="${i}" data-d="-1" aria-label="Fewer ${p.n}">−</button><output>${B.q[i]}</output><button type="button" data-i="${i}" data-d="1" aria-label="More ${p.n}">+</button></span></li>`).join('');
+ $b('term').innerHTML=P.terms.map(t=>`<option value="${t}"${t===B.term?' selected':''}>${t} days</option>`).join('');
+ const tot=PRODUCTS.reduce((a,p,i)=>a+p.p*B.q[i],0),over=tot>P.limit,n=B.term/15;
+ $b('limt').textContent=`${mad(tot)} of ${mad(P.limit)}`;$b('limbar').style.width=Math.min(100,tot/P.limit*100)+'%';$b('lim').classList.toggle('over',over);
+ const each=Math.floor(tot/n);let rows='';for(let k=1;k<=n;k++)rows+=`<dt>Repayment ${k}, ${day(15*k)}</dt><dd>${mad(k<n?each:tot-each*(n-1))}</dd>`;
+ $b('sum').innerHTML=`<dt>Order total</dt><dd>${mad(tot)}</dd><dt>Paid today</dt><dd>0 MAD</dd><dt>Interest</dt><dd class="z">0 MAD</dd>${tot?rows:''}<dt>Points if repaid on time</dt><dd>${Math.floor(tot/10)*P.mult}</dd>`;
+ $b('order').disabled=!tot||over;
+ $b('msg').textContent=over?(B.plan==='free'?'Over your Free limit. Remove items or switch to the subscription.':'Over your limit. Remove some items.'):'';
+ snap()};
+$b('items').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;B.q[i]=Math.max(0,Math.min(99,B.q[i]+ +b.dataset.d));renderB()});
+for(const id of ['pl-free','pl-plus'])$b(id).addEventListener('click',e=>{B.plan=e.currentTarget.dataset.plan;renderB()});
+$b('term').addEventListener('change',e=>{B.term=+e.target.value;renderB()});
+$b('order').addEventListener('click',()=>{$b('msg').textContent=`Order sent to your supplier. First repayment due ${day(15)}. (Demo only: nothing is ordered.)`});
+const bootB=d=>{if(d&&Array.isArray(d.q)&&d.q.length===PRODUCTS.length){B.plan=PLANS[d.plan]?d.plan:'free';B.q=d.q.map(x=>Math.max(0,Math.min(99,+x||0)));B.term=+d.term||30}renderB()};
+try{window.claude?.hot?.ready?window.claude.hot.ready(bootB):bootB(window.claude?.hot?.data??{})}catch(_){bootB({})}
+
 /* ---------- map data ---------- */
 const D={t:'Mohammed El Himar',kids:[
  {key:'experience',t:'Experience',page:'work',kids:[
@@ -675,9 +1014,12 @@ const D={t:'Mohammed El Himar',kids:[
   {t:'Languages',items:['Arabic (native)','French (fluent)','English (fluent, EF SET C2)']},
   {t:'Interests',items:['Guitar','Cooking','Poker','Hackathons and problem-solving']}
  ]},
- {key:'documents',t:'Documents',kids:[
+ {key:'documents',t:'Application',kids:[
+  {t:'Job ad',org:'Roland Berger internship, and how I match it',go:'#job'},
+  {t:'Portfolio',org:'Six projects and a BNPL demo',go:'#portfolio'},
+  {t:'Videos',org:'Video résumé, pitch and site tour',go:'#videos'},
   {t:'Cover letter',org:'Why consulting, in one page',go:'#letter'},
-  {t:'Résumé',org:'The full one-page résumé',go:'#resume'}
+  {t:'Résumé',org:'The full one-page résumé, as a PDF',go:'#resume'}
  ]},
  {key:'contact',t:'Contact',kids:[
   {t:'Email',org:'mohammed.elhimar04@gmail.com',go:'mailto:mohammed.elhimar04@gmail.com'},
